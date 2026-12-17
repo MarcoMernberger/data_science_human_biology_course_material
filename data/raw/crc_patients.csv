@@ -1,0 +1,63 @@
+patient_id,age_years,sex,height_cm,weight_kg,tumor_stage,tumor_site,tp53_status,kras_status,apc_status
+P001,82,female,157,67.5,III,left colon,wild type,mutant,mutant
+P002,67,male,188,89.9,IV,left colon,mutant,mutant,mutant
+P003,72,female,177,66.9,II,left colon,wild type,wild type,mutant
+P004,74,male,190,116.5,II,left colon,mutant,mutant,wild type
+P005,67,male,185,96.5,I,right colon,mutant,wild type,mutant
+P006,55,female,175,80.1,IV,left colon,wild type,mutant,mutant
+P007,86,male,171,74.6,III,right colon,mutant,mutant,mutant
+P008,72,male,183,88.6,III,right colon,Mutant,wild type,mutant
+P009,78,male,172,68.5,III,right colon,wild type,wild type,mutant
+P010,60,male,189,89.4,II,right colon,wild type,wild type,mutant
+P011,74,female,168,73.0,IV,right colon,wild type,,mutant
+P012,81,female,168,62.8,II,left colon,wild type,mutant,mutant
+P013,63,male,177,92.7,I,left colon,mutant,mutant,mutant
+P014,45,male,186,91.3,IV,right colon,mutant,wild type,mutant
+P015,67,male,175,83.8,III,rectum,mutant,wild type,mutant
+P016,68,female,174,90.8,II,left colon,wild type,wild type,mutant
+P017,48,female,161,59.3,III,right colon,mutant,wild type,wild type
+P018,60,male,174,77.4,II,rectum,wild type,wild type,wild type
+P019,62,female,177,71.8,III,rectum,wild type,mutant,wild type
+P020,74,Female ,173,86.0,II,rectum,wild type,wild type,mutant
+P021,56,male,168,55.0,IV,rectum,wild type,wild type,mutant
+P022,48,female,170,93.1,II,rectum,wild type,mutant,mutant
+P023,66,female,163,64.4,II,left colon,mutant,wild type,mutant
+P024,,male,182,87.1,II,left colon,mutant,wild type,mutant
+P025,72,male,170,97.0,IV,right colon,mutant,mutant,mutant
+P026,70,female,165,88.6,II,rectum,mutant,mutant,wild type
+P027,74,male,177,83.0,III,left colon,mutant,,wild type
+P028,-74,male,176,87.1,III,left colon,mutant,wild type,mutant
+P029,80,male,173,75.6,II,rectum,wild type,wild type,mutant
+P030,69,male,187,78.8,II,right colon,mutant,mutant,mutant
+P031,52,male,162,81.6,III,rectum,mutant,mutant,mutant
+P032,,male,178,90.1,III,left colon,mutant,wild type,mutant
+P033,65,male,175,83.2,I,left colon,mutant,mutant,wild type
+P034,47,female,164,62.2,3,right colon,mutant,mutant,wild type
+P035,71,male,189,90.8,IV,rectum,wild type,wild type,mutant
+P036,59,female,167,77.7,3,right colon,wild type,wild type,mutant
+P037,60,male,161,81.6,IV,left colon,mutant,mutant,mutant
+P009,78,male,172,68.5,III,right colon,wild type,wild type,mutant
+P038,72,female,163,104.7,III,rectum,MUT,mutant,wild type
+P039,67,female,155,55.1,II,left colon,wild type,wild type,mutant
+P040,74,female,174,70.3,I,left colon,wild type,wild type,mutant
+P041,63,female,171,69.0,IV,right colon,mutant,mutant,mutant
+P042,68,male,177,68.8,III,left colon,wild type,wild type,mutant
+P043,38,male,174,89.8,III,right colon,MUT,wild type,mutant
+P044,59,female,161,69.9,IV,left colon,wild type,wild type,mutant
+P045,40,F,183,101.6,I,right colon,wild type,mutant,wild type
+P046,,female,163,78.0,III,left colon,mutant,wild type,mutant
+P047,64,male,178,98.7,II,left colon,mutant,mutant,mutant
+P048,,male,187,94.3,III,left colon,wild type,wild type,wild type
+P049,66,female,172,72.3,I,right colon,mutant,mutant,mutant
+P050,52,male,170,90.3,IV,rectum,mutant,mutant,wild type
+P051,64,male,168,75.3,III,rectum,wild type,wild type,wild type
+P040,74,female,174,70.3,I,left colon,wild type,wild type,mutant
+P052,73,male,165,83.7,IV,right colon,mutant,wild type,wild type
+P053,62,female,166,81.6,II,left colon,wild type,wild type,mutant
+P054,55,female,160,52.7,III,left colon,wild type,wild type,mutant
+P055,78,male,168,60.1,II,rectum,wild type,mutant,mutant
+P056,64,F,156,57.0,III,left colon,mutant,wild type,mutant
+P057,69,male,190,112.6,I,left colon,Mutant,wild type,mutant
+P058,72,male,172,78.5,IV,left colon,wild type,wild type,mutant
+P059,74,Female ,167,62.6,I,right colon,mutant,wild type,wild type
+P060,58,male,192,56.7,II,rectum,wild type,wild type,mutant

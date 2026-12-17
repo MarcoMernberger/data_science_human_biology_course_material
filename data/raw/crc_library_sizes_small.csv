@@ -1,0 +1,9 @@
+sample_id,tissue_type,library_size
+P001_T,tumor,19764410
+P001_N,normal,16151213
+P002_T,tumor,26940302
+P002_N,normal,4200000
+P004_T,tumor,23254877
+P004_N,normal,29495435
+P006_T,tumor,24088617
+P006_N,normal,19179919

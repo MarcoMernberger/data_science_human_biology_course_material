@@ -1,0 +1,17 @@
+# Python environment (created by uv sync)
+.venv/
+
+# Your own work: copies of the notebooks in my_work/dayNN/
+my_work/
+
+# Figures and files written by the notebooks
+outputs/*
+!outputs/.gitkeep
+
+# Files written by the notebooks into data/processed/
+data/processed/*
+!data/processed/.gitkeep
+
+# Caches
+__pycache__/
+.ipynb_checkpoints/

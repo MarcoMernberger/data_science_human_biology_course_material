@@ -1,0 +1,1684 @@
+plate,organoid_id,patient_id,tp53_status,kras_status,drug,concentration_uM,replicate,viability_percent
+PL1,ORG01,P005,mutant,wild type,5-FU,0.1,1,101.5
+PL1,ORG01,P005,mutant,wild type,5-FU,0.1,2,104.0
+PL1,ORG01,P005,mutant,wild type,5-FU,0.1,3,100.1
+PL1,ORG01,P005,mutant,wild type,5-FU,0.3,1,96.7
+PL1,ORG01,P005,mutant,wild type,5-FU,0.3,2,99.0
+PL1,ORG01,P005,mutant,wild type,5-FU,0.3,3,98.8
+PL1,ORG01,P005,mutant,wild type,5-FU,1.0,1,87.4
+PL1,ORG01,P005,mutant,wild type,5-FU,1.0,2,86.0
+PL1,ORG01,P005,mutant,wild type,5-FU,1.0,3,96.2
+PL1,ORG01,P005,mutant,wild type,5-FU,3.0,1,79.3
+PL1,ORG01,P005,mutant,wild type,5-FU,3.0,2,77.9
+PL1,ORG01,P005,mutant,wild type,5-FU,3.0,3,78.2
+PL1,ORG01,P005,mutant,wild type,5-FU,10.0,1,58.5
+PL1,ORG01,P005,mutant,wild type,5-FU,10.0,2,53.3
+PL1,ORG01,P005,mutant,wild type,5-FU,10.0,3,49.7
+PL1,ORG01,P005,mutant,wild type,5-FU,30.0,1,37.0
+PL1,ORG01,P005,mutant,wild type,5-FU,30.0,2,35.5
+PL1,ORG01,P005,mutant,wild type,5-FU,30.0,3,39.0
+PL1,ORG01,P005,mutant,wild type,5-FU,100.0,1,28.5
+PL1,ORG01,P005,mutant,wild type,5-FU,100.0,2,20.3
+PL1,ORG01,P005,mutant,wild type,5-FU,100.0,3,17.9
+PL1,ORG02,P006,wild type,mutant,5-FU,0.1,1,88.2
+PL1,ORG02,P006,wild type,mutant,5-FU,0.1,2,105.9
+PL1,ORG02,P006,wild type,mutant,5-FU,0.1,3,89.5
+PL1,ORG02,P006,wild type,mutant,5-FU,0.3,1,95.0
+PL1,ORG02,P006,wild type,mutant,5-FU,0.3,2,96.6
+PL1,ORG02,P006,wild type,mutant,5-FU,0.3,3,103.2
+PL1,ORG02,P006,wild type,mutant,5-FU,1.0,1,87.8
+PL1,ORG02,P006,wild type,mutant,5-FU,1.0,2,78.4
+PL1,ORG02,P006,wild type,mutant,5-FU,1.0,3,87.8
+PL1,ORG02,P006,wild type,mutant,5-FU,3.0,1,57.4
+PL1,ORG02,P006,wild type,mutant,5-FU,3.0,2,65.5
+PL1,ORG02,P006,wild type,mutant,5-FU,3.0,3,62.7
+PL1,ORG02,P006,wild type,mutant,5-FU,10.0,1,41.6
+PL1,ORG02,P006,wild type,mutant,5-FU,10.0,2,37.9
+PL1,ORG02,P006,wild type,mutant,5-FU,10.0,3,50.4
+PL1,ORG02,P006,wild type,mutant,5-FU,30.0,1,30.2
+PL1,ORG02,P006,wild type,mutant,5-FU,30.0,2,24.8
+PL1,ORG02,P006,wild type,mutant,5-FU,30.0,3,23.7
+PL1,ORG02,P006,wild type,mutant,5-FU,100.0,1,26.7
+PL1,ORG02,P006,wild type,mutant,5-FU,100.0,2,29.1
+PL1,ORG02,P006,wild type,mutant,5-FU,100.0,3,22.2
+PL1,ORG03,P009,wild type,wild type,5-FU,0.1,1,102.1
+PL1,ORG03,P009,wild type,wild type,5-FU,0.1,2,102.9
+PL1,ORG03,P009,wild type,wild type,5-FU,0.1,3,104.8
+PL1,ORG03,P009,wild type,wild type,5-FU,0.3,1,99.1
+PL1,ORG03,P009,wild type,wild type,5-FU,0.3,2,97.3
+PL1,ORG03,P009,wild type,wild type,5-FU,0.3,3,89.0
+PL1,ORG03,P009,wild type,wild type,5-FU,1.0,1,95.6
+PL1,ORG03,P009,wild type,wild type,5-FU,1.0,2,83.8
+PL1,ORG03,P009,wild type,wild type,5-FU,1.0,3,92.1
+PL1,ORG03,P009,wild type,wild type,5-FU,3.0,1,63.1
+PL1,ORG03,P009,wild type,wild type,5-FU,3.0,2,69.6
+PL1,ORG03,P009,wild type,wild type,5-FU,3.0,3,69.9
+PL1,ORG03,P009,wild type,wild type,5-FU,10.0,1,46.4
+PL1,ORG03,P009,wild type,wild type,5-FU,10.0,2,45.4
+PL1,ORG03,P009,wild type,wild type,5-FU,10.0,3,41.3
+PL1,ORG03,P009,wild type,wild type,5-FU,30.0,1,27.0
+PL1,ORG03,P009,wild type,wild type,5-FU,30.0,2,36.6
+PL1,ORG03,P009,wild type,wild type,5-FU,30.0,3,25.0
+PL1,ORG03,P009,wild type,wild type,5-FU,100.0,1,17.6
+PL1,ORG03,P009,wild type,wild type,5-FU,100.0,2,16.6
+PL1,ORG03,P009,wild type,wild type,5-FU,100.0,3,24.1
+PL1,ORG04,P012,wild type,mutant,5-FU,0.1,1,100.8
+PL1,ORG04,P012,wild type,mutant,5-FU,0.1,2,103.5
+PL1,ORG04,P012,wild type,mutant,5-FU,0.1,3,99.1
+PL1,ORG04,P012,wild type,mutant,5-FU,0.3,1,105.4
+PL1,ORG04,P012,wild type,mutant,5-FU,0.3,2,96.8
+PL1,ORG04,P012,wild type,mutant,5-FU,0.3,3,102.9
+PL1,ORG04,P012,wild type,mutant,5-FU,1.0,1,88.9
+PL1,ORG04,P012,wild type,mutant,5-FU,1.0,2,93.7
+PL1,ORG04,P012,wild type,mutant,5-FU,1.0,3,85.8
+PL1,ORG04,P012,wild type,mutant,5-FU,3.0,1,69.1
+PL1,ORG04,P012,wild type,mutant,5-FU,3.0,2,78.1
+PL1,ORG04,P012,wild type,mutant,5-FU,3.0,3,72.6
+PL1,ORG04,P012,wild type,mutant,5-FU,10.0,1,42.9
+PL1,ORG04,P012,wild type,mutant,5-FU,10.0,2,52.7
+PL1,ORG04,P012,wild type,mutant,5-FU,10.0,3,48.7
+PL1,ORG04,P012,wild type,mutant,5-FU,30.0,1,30.3
+PL1,ORG04,P012,wild type,mutant,5-FU,30.0,2,20.1
+PL1,ORG04,P012,wild type,mutant,5-FU,30.0,3,24.6
+PL1,ORG04,P012,wild type,mutant,5-FU,100.0,1,14.2
+PL1,ORG04,P012,wild type,mutant,5-FU,100.0,2,23.1
+PL1,ORG04,P012,wild type,mutant,5-FU,100.0,3,22.3
+PL1,ORG05,P015,mutant,wild type,5-FU,0.1,1,97.5
+PL1,ORG05,P015,mutant,wild type,5-FU,0.1,2,102.9
+PL1,ORG05,P015,mutant,wild type,5-FU,0.1,3,92.7
+PL1,ORG05,P015,mutant,wild type,5-FU,0.3,1,93.1
+PL1,ORG05,P015,mutant,wild type,5-FU,0.3,2,92.1
+PL1,ORG05,P015,mutant,wild type,5-FU,0.3,3,98.3
+PL1,ORG05,P015,mutant,wild type,5-FU,1.0,1,83.8
+PL1,ORG05,P015,mutant,wild type,5-FU,1.0,2,78.3
+PL1,ORG05,P015,mutant,wild type,5-FU,1.0,3,92.1
+PL1,ORG05,P015,mutant,wild type,5-FU,3.0,1,69.6
+PL1,ORG05,P015,mutant,wild type,5-FU,3.0,2,76.7
+PL1,ORG05,P015,mutant,wild type,5-FU,3.0,3,68.3
+PL1,ORG05,P015,mutant,wild type,5-FU,10.0,1,38.9
+PL1,ORG05,P015,mutant,wild type,5-FU,10.0,2,35.3
+PL1,ORG05,P015,mutant,wild type,5-FU,10.0,3,48.9
+PL1,ORG05,P015,mutant,wild type,5-FU,30.0,1,32.5
+PL1,ORG05,P015,mutant,wild type,5-FU,30.0,2,8.9
+PL1,ORG05,P015,mutant,wild type,5-FU,30.0,3,14.2
+PL1,ORG05,P015,mutant,wild type,5-FU,100.0,1,3.7
+PL1,ORG05,P015,mutant,wild type,5-FU,100.0,2,5.5
+PL1,ORG05,P015,mutant,wild type,5-FU,100.0,3,13.5
+PL1,ORG06,P016,wild type,wild type,5-FU,0.1,1,97.5
+PL1,ORG06,P016,wild type,wild type,5-FU,0.1,2,103.2
+PL1,ORG06,P016,wild type,wild type,5-FU,0.1,3,106.0
+PL1,ORG06,P016,wild type,wild type,5-FU,0.3,1,98.9
+PL1,ORG06,P016,wild type,wild type,5-FU,0.3,2,93.7
+PL1,ORG06,P016,wild type,wild type,5-FU,0.3,3,100.9
+PL1,ORG06,P016,wild type,wild type,5-FU,1.0,1,85.7
+PL1,ORG06,P016,wild type,wild type,5-FU,1.0,2,86.1
+PL1,ORG06,P016,wild type,wild type,5-FU,1.0,3,92.5
+PL1,ORG06,P016,wild type,wild type,5-FU,3.0,1,71.8
+PL1,ORG06,P016,wild type,wild type,5-FU,3.0,2,68.2
+PL1,ORG06,P016,wild type,wild type,5-FU,3.0,3,77.7
+PL1,ORG06,P016,wild type,wild type,5-FU,10.0,1,47.5
+PL1,ORG06,P016,wild type,wild type,5-FU,10.0,2,49.7
+PL1,ORG06,P016,wild type,wild type,5-FU,10.0,3,42.5
+PL1,ORG06,P016,wild type,wild type,5-FU,30.0,1,36.2
+PL1,ORG06,P016,wild type,wild type,5-FU,30.0,2,27.0
+PL1,ORG06,P016,wild type,wild type,5-FU,30.0,3,26.9
+PL1,ORG06,P016,wild type,wild type,5-FU,100.0,1,23.7
+PL1,ORG06,P016,wild type,wild type,5-FU,100.0,2,28.9
+PL1,ORG06,P016,wild type,wild type,5-FU,100.0,3,23.5
+PL1,ORG07,P024,mutant,wild type,5-FU,0.1,1,96.2
+PL1,ORG07,P024,mutant,wild type,5-FU,0.1,2,92.8
+PL1,ORG07,P024,mutant,wild type,5-FU,0.1,3,94.5
+PL1,ORG07,P024,mutant,wild type,5-FU,0.3,1,100.4
+PL1,ORG07,P024,mutant,wild type,5-FU,0.3,2,92.4
+PL1,ORG07,P024,mutant,wild type,5-FU,0.3,3,101.1
+PL1,ORG07,P024,mutant,wild type,5-FU,1.0,1,88.3
+PL1,ORG07,P024,mutant,wild type,5-FU,1.0,2,99.3
+PL1,ORG07,P024,mutant,wild type,5-FU,1.0,3,85.5
+PL1,ORG07,P024,mutant,wild type,5-FU,3.0,1,78.4
+PL1,ORG07,P024,mutant,wild type,5-FU,3.0,2,75.5
+PL1,ORG07,P024,mutant,wild type,5-FU,3.0,3,73.7
+PL1,ORG07,P024,mutant,wild type,5-FU,10.0,1,53.7
+PL1,ORG07,P024,mutant,wild type,5-FU,10.0,2,57.1
+PL1,ORG07,P024,mutant,wild type,5-FU,10.0,3,62.0
+PL1,ORG07,P024,mutant,wild type,5-FU,30.0,1,28.4
+PL1,ORG07,P024,mutant,wild type,5-FU,30.0,2,41.1
+PL1,ORG07,P024,mutant,wild type,5-FU,30.0,3,28.8
+PL1,ORG07,P024,mutant,wild type,5-FU,100.0,1,24.9
+PL1,ORG07,P024,mutant,wild type,5-FU,100.0,2,18.5
+PL1,ORG07,P024,mutant,wild type,5-FU,100.0,3,14.7
+PL1,ORG08,P025,mutant,mutant,5-FU,0.1,1,97.6
+PL1,ORG08,P025,mutant,mutant,5-FU,0.1,2,102.2
+PL1,ORG08,P025,mutant,mutant,5-FU,0.1,3,108.5
+PL1,ORG08,P025,mutant,mutant,5-FU,0.3,1,92.3
+PL1,ORG08,P025,mutant,mutant,5-FU,0.3,2,99.3
+PL1,ORG08,P025,mutant,mutant,5-FU,0.3,3,101.1
+PL1,ORG08,P025,mutant,mutant,5-FU,1.0,1,85.0
+PL1,ORG08,P025,mutant,mutant,5-FU,1.0,2,84.4
+PL1,ORG08,P025,mutant,mutant,5-FU,1.0,3,84.0
+PL1,ORG08,P025,mutant,mutant,5-FU,3.0,1,67.6
+PL1,ORG08,P025,mutant,mutant,5-FU,3.0,2,70.6
+PL1,ORG08,P025,mutant,mutant,5-FU,3.0,3,81.1
+PL1,ORG08,P025,mutant,mutant,5-FU,10.0,1,50.3
+PL1,ORG08,P025,mutant,mutant,5-FU,10.0,2,51.2
+PL1,ORG08,P025,mutant,mutant,5-FU,10.0,3,34.9
+PL1,ORG08,P025,mutant,mutant,5-FU,30.0,1,28.7
+PL1,ORG08,P025,mutant,mutant,5-FU,30.0,2,30.5
+PL1,ORG08,P025,mutant,mutant,5-FU,30.0,3,41.5
+PL1,ORG08,P025,mutant,mutant,5-FU,100.0,1,19.5
+PL1,ORG08,P025,mutant,mutant,5-FU,100.0,2,20.6
+PL1,ORG08,P025,mutant,mutant,5-FU,100.0,3,29.7
+PL1,ORG09,P031,mutant,mutant,5-FU,0.1,1,109.3
+PL1,ORG09,P031,mutant,mutant,5-FU,0.1,2,98.6
+PL1,ORG09,P031,mutant,mutant,5-FU,0.1,3,105.5
+PL1,ORG09,P031,mutant,mutant,5-FU,0.3,1,97.5
+PL1,ORG09,P031,mutant,mutant,5-FU,0.3,2,89.0
+PL1,ORG09,P031,mutant,mutant,5-FU,0.3,3,92.4
+PL1,ORG09,P031,mutant,mutant,5-FU,1.0,1,88.9
+PL1,ORG09,P031,mutant,mutant,5-FU,1.0,2,88.1
+PL1,ORG09,P031,mutant,mutant,5-FU,1.0,3,90.4
+PL1,ORG09,P031,mutant,mutant,5-FU,3.0,1,82.5
+PL1,ORG09,P031,mutant,mutant,5-FU,3.0,2,76.6
+PL1,ORG09,P031,mutant,mutant,5-FU,3.0,3,67.7
+PL1,ORG09,P031,mutant,mutant,5-FU,10.0,1,50.7
+PL1,ORG09,P031,mutant,mutant,5-FU,10.0,2,46.9
+PL1,ORG09,P031,mutant,mutant,5-FU,10.0,3,47.9
+PL1,ORG09,P031,mutant,mutant,5-FU,30.0,1,15.3
+PL1,ORG09,P031,mutant,mutant,5-FU,30.0,2,29.7
+PL1,ORG09,P031,mutant,mutant,5-FU,30.0,3,33.2
+PL1,ORG09,P031,mutant,mutant,5-FU,100.0,1,12.8
+PL1,ORG09,P031,mutant,mutant,5-FU,100.0,2,12.8
+PL1,ORG09,P031,mutant,mutant,5-FU,100.0,3,14.8
+PL1,ORG10,P035,wild type,wild type,5-FU,0.1,1,100.0
+PL1,ORG10,P035,wild type,wild type,5-FU,0.1,2,98.9
+PL1,ORG10,P035,wild type,wild type,5-FU,0.1,3,90.6
+PL1,ORG10,P035,wild type,wild type,5-FU,0.3,1,95.7
+PL1,ORG10,P035,wild type,wild type,5-FU,0.3,2,104.1
+PL1,ORG10,P035,wild type,wild type,5-FU,0.3,3,93.2
+PL1,ORG10,P035,wild type,wild type,5-FU,1.0,1,75.7
+PL1,ORG10,P035,wild type,wild type,5-FU,1.0,2,86.3
+PL1,ORG10,P035,wild type,wild type,5-FU,1.0,3,83.2
+PL1,ORG10,P035,wild type,wild type,5-FU,3.0,1,61.4
+PL1,ORG10,P035,wild type,wild type,5-FU,3.0,2,70.8
+PL1,ORG10,P035,wild type,wild type,5-FU,3.0,3,69.7
+PL1,ORG10,P035,wild type,wild type,5-FU,10.0,1,50.1
+PL1,ORG10,P035,wild type,wild type,5-FU,10.0,2,47.9
+PL1,ORG10,P035,wild type,wild type,5-FU,10.0,3,60.0
+PL1,ORG10,P035,wild type,wild type,5-FU,30.0,1,34.6
+PL1,ORG10,P035,wild type,wild type,5-FU,30.0,2,29.7
+PL1,ORG10,P035,wild type,wild type,5-FU,30.0,3,27.4
+PL1,ORG10,P035,wild type,wild type,5-FU,100.0,1,21.8
+PL1,ORG10,P035,wild type,wild type,5-FU,100.0,2,18.0
+PL1,ORG10,P035,wild type,wild type,5-FU,100.0,3,27.3
+PL2,ORG11,P038,mutant,mutant,5-FU,0.1,1,
+PL2,ORG11,P038,mutant,mutant,5-FU,0.1,2,
+PL2,ORG11,P038,mutant,mutant,5-FU,0.1,3,
+PL2,ORG11,P038,mutant,mutant,5-FU,0.3,1,
+PL2,ORG11,P038,mutant,mutant,5-FU,0.3,2,
+PL2,ORG11,P038,mutant,mutant,5-FU,0.3,3,
+PL2,ORG11,P038,mutant,mutant,5-FU,1.0,1,
+PL2,ORG11,P038,mutant,mutant,5-FU,1.0,2,
+PL2,ORG11,P038,mutant,mutant,5-FU,1.0,3,
+PL2,ORG11,P038,mutant,mutant,5-FU,3.0,1,
+PL2,ORG11,P038,mutant,mutant,5-FU,3.0,2,
+PL2,ORG11,P038,mutant,mutant,5-FU,3.0,3,
+PL2,ORG11,P038,mutant,mutant,5-FU,10.0,1,
+PL2,ORG11,P038,mutant,mutant,5-FU,10.0,2,
+PL2,ORG11,P038,mutant,mutant,5-FU,10.0,3,
+PL2,ORG11,P038,mutant,mutant,5-FU,30.0,1,
+PL2,ORG11,P038,mutant,mutant,5-FU,30.0,2,
+PL2,ORG11,P038,mutant,mutant,5-FU,30.0,3,
+PL2,ORG11,P038,mutant,mutant,5-FU,100.0,1,
+PL2,ORG11,P038,mutant,mutant,5-FU,100.0,2,
+PL2,ORG11,P038,mutant,mutant,5-FU,100.0,3,
+PL2,ORG12,P039,wild type,wild type,5-FU,0.1,1,
+PL2,ORG12,P039,wild type,wild type,5-FU,0.1,2,
+PL2,ORG12,P039,wild type,wild type,5-FU,0.1,3,
+PL2,ORG12,P039,wild type,wild type,5-FU,0.3,1,
+PL2,ORG12,P039,wild type,wild type,5-FU,0.3,2,
+PL2,ORG12,P039,wild type,wild type,5-FU,0.3,3,
+PL2,ORG12,P039,wild type,wild type,5-FU,1.0,1,
+PL2,ORG12,P039,wild type,wild type,5-FU,1.0,2,
+PL2,ORG12,P039,wild type,wild type,5-FU,1.0,3,
+PL2,ORG12,P039,wild type,wild type,5-FU,3.0,1,
+PL2,ORG12,P039,wild type,wild type,5-FU,3.0,2,
+PL2,ORG12,P039,wild type,wild type,5-FU,3.0,3,
+PL2,ORG12,P039,wild type,wild type,5-FU,10.0,1,
+PL2,ORG12,P039,wild type,wild type,5-FU,10.0,2,
+PL2,ORG12,P039,wild type,wild type,5-FU,10.0,3,
+PL2,ORG12,P039,wild type,wild type,5-FU,30.0,1,
+PL2,ORG12,P039,wild type,wild type,5-FU,30.0,2,
+PL2,ORG12,P039,wild type,wild type,5-FU,30.0,3,
+PL2,ORG12,P039,wild type,wild type,5-FU,100.0,1,
+PL2,ORG12,P039,wild type,wild type,5-FU,100.0,2,
+PL2,ORG12,P039,wild type,wild type,5-FU,100.0,3,
+PL2,ORG13,P041,wild type,mutant,5-FU,0.1,1,
+PL2,ORG13,P041,wild type,mutant,5-FU,0.1,2,
+PL2,ORG13,P041,wild type,mutant,5-FU,0.1,3,
+PL2,ORG13,P041,wild type,mutant,5-FU,0.3,1,
+PL2,ORG13,P041,wild type,mutant,5-FU,0.3,2,
+PL2,ORG13,P041,wild type,mutant,5-FU,0.3,3,
+PL2,ORG13,P041,wild type,mutant,5-FU,1.0,1,
+PL2,ORG13,P041,wild type,mutant,5-FU,1.0,2,
+PL2,ORG13,P041,wild type,mutant,5-FU,1.0,3,
+PL2,ORG13,P041,wild type,mutant,5-FU,3.0,1,
+PL2,ORG13,P041,wild type,mutant,5-FU,3.0,2,
+PL2,ORG13,P041,wild type,mutant,5-FU,3.0,3,
+PL2,ORG13,P041,wild type,mutant,5-FU,10.0,1,
+PL2,ORG13,P041,wild type,mutant,5-FU,10.0,2,
+PL2,ORG13,P041,wild type,mutant,5-FU,10.0,3,
+PL2,ORG13,P041,wild type,mutant,5-FU,30.0,1,
+PL2,ORG13,P041,wild type,mutant,5-FU,30.0,2,
+PL2,ORG13,P041,wild type,mutant,5-FU,30.0,3,
+PL2,ORG13,P041,wild type,mutant,5-FU,100.0,1,
+PL2,ORG13,P041,wild type,mutant,5-FU,100.0,2,
+PL2,ORG13,P041,wild type,mutant,5-FU,100.0,3,
+PL2,ORG14,P042,wild type,wild type,5-FU,0.1,1,
+PL2,ORG14,P042,wild type,wild type,5-FU,0.1,2,
+PL2,ORG14,P042,wild type,wild type,5-FU,0.1,3,
+PL2,ORG14,P042,wild type,wild type,5-FU,0.3,1,
+PL2,ORG14,P042,wild type,wild type,5-FU,0.3,2,
+PL2,ORG14,P042,wild type,wild type,5-FU,0.3,3,
+PL2,ORG14,P042,wild type,wild type,5-FU,1.0,1,
+PL2,ORG14,P042,wild type,wild type,5-FU,1.0,2,
+PL2,ORG14,P042,wild type,wild type,5-FU,1.0,3,
+PL2,ORG14,P042,wild type,wild type,5-FU,3.0,1,
+PL2,ORG14,P042,wild type,wild type,5-FU,3.0,2,
+PL2,ORG14,P042,wild type,wild type,5-FU,3.0,3,
+PL2,ORG14,P042,wild type,wild type,5-FU,10.0,1,
+PL2,ORG14,P042,wild type,wild type,5-FU,10.0,2,
+PL2,ORG14,P042,wild type,wild type,5-FU,10.0,3,
+PL2,ORG14,P042,wild type,wild type,5-FU,30.0,1,
+PL2,ORG14,P042,wild type,wild type,5-FU,30.0,2,
+PL2,ORG14,P042,wild type,wild type,5-FU,30.0,3,
+PL2,ORG14,P042,wild type,wild type,5-FU,100.0,1,
+PL2,ORG14,P042,wild type,wild type,5-FU,100.0,2,
+PL2,ORG14,P042,wild type,wild type,5-FU,100.0,3,
+PL2,ORG15,P045,wild type,mutant,5-FU,0.1,1,
+PL2,ORG15,P045,wild type,mutant,5-FU,0.1,2,
+PL2,ORG15,P045,wild type,mutant,5-FU,0.1,3,
+PL2,ORG15,P045,wild type,mutant,5-FU,0.3,1,
+PL2,ORG15,P045,wild type,mutant,5-FU,0.3,2,
+PL2,ORG15,P045,wild type,mutant,5-FU,0.3,3,
+PL2,ORG15,P045,wild type,mutant,5-FU,1.0,1,
+PL2,ORG15,P045,wild type,mutant,5-FU,1.0,2,
+PL2,ORG15,P045,wild type,mutant,5-FU,1.0,3,
+PL2,ORG15,P045,wild type,mutant,5-FU,3.0,1,
+PL2,ORG15,P045,wild type,mutant,5-FU,3.0,2,
+PL2,ORG15,P045,wild type,mutant,5-FU,3.0,3,
+PL2,ORG15,P045,wild type,mutant,5-FU,10.0,1,
+PL2,ORG15,P045,wild type,mutant,5-FU,10.0,2,
+PL2,ORG15,P045,wild type,mutant,5-FU,10.0,3,
+PL2,ORG15,P045,wild type,mutant,5-FU,30.0,1,
+PL2,ORG15,P045,wild type,mutant,5-FU,30.0,2,
+PL2,ORG15,P045,wild type,mutant,5-FU,30.0,3,
+PL2,ORG15,P045,wild type,mutant,5-FU,100.0,1,
+PL2,ORG15,P045,wild type,mutant,5-FU,100.0,2,
+PL2,ORG15,P045,wild type,mutant,5-FU,100.0,3,
+PL2,ORG16,P046,mutant,wild type,5-FU,0.1,1,
+PL2,ORG16,P046,mutant,wild type,5-FU,0.1,2,
+PL2,ORG16,P046,mutant,wild type,5-FU,0.1,3,
+PL2,ORG16,P046,mutant,wild type,5-FU,0.3,1,
+PL2,ORG16,P046,mutant,wild type,5-FU,0.3,2,
+PL2,ORG16,P046,mutant,wild type,5-FU,0.3,3,
+PL2,ORG16,P046,mutant,wild type,5-FU,1.0,1,
+PL2,ORG16,P046,mutant,wild type,5-FU,1.0,2,
+PL2,ORG16,P046,mutant,wild type,5-FU,1.0,3,
+PL2,ORG16,P046,mutant,wild type,5-FU,3.0,1,
+PL2,ORG16,P046,mutant,wild type,5-FU,3.0,2,
+PL2,ORG16,P046,mutant,wild type,5-FU,3.0,3,
+PL2,ORG16,P046,mutant,wild type,5-FU,10.0,1,
+PL2,ORG16,P046,mutant,wild type,5-FU,10.0,2,
+PL2,ORG16,P046,mutant,wild type,5-FU,10.0,3,
+PL2,ORG16,P046,mutant,wild type,5-FU,30.0,1,
+PL2,ORG16,P046,mutant,wild type,5-FU,30.0,2,
+PL2,ORG16,P046,mutant,wild type,5-FU,30.0,3,
+PL2,ORG16,P046,mutant,wild type,5-FU,100.0,1,
+PL2,ORG16,P046,mutant,wild type,5-FU,100.0,2,
+PL2,ORG16,P046,mutant,wild type,5-FU,100.0,3,
+PL2,ORG17,P048,wild type,wild type,5-FU,0.1,1,
+PL2,ORG17,P048,wild type,wild type,5-FU,0.1,2,
+PL2,ORG17,P048,wild type,wild type,5-FU,0.1,3,
+PL2,ORG17,P048,wild type,wild type,5-FU,0.3,1,
+PL2,ORG17,P048,wild type,wild type,5-FU,0.3,2,
+PL2,ORG17,P048,wild type,wild type,5-FU,0.3,3,
+PL2,ORG17,P048,wild type,wild type,5-FU,1.0,1,
+PL2,ORG17,P048,wild type,wild type,5-FU,1.0,2,
+PL2,ORG17,P048,wild type,wild type,5-FU,1.0,3,
+PL2,ORG17,P048,wild type,wild type,5-FU,3.0,1,
+PL2,ORG17,P048,wild type,wild type,5-FU,3.0,2,
+PL2,ORG17,P048,wild type,wild type,5-FU,3.0,3,
+PL2,ORG17,P048,wild type,wild type,5-FU,10.0,1,
+PL2,ORG17,P048,wild type,wild type,5-FU,10.0,2,
+PL2,ORG17,P048,wild type,wild type,5-FU,10.0,3,
+PL2,ORG17,P048,wild type,wild type,5-FU,30.0,1,
+PL2,ORG17,P048,wild type,wild type,5-FU,30.0,2,
+PL2,ORG17,P048,wild type,wild type,5-FU,30.0,3,
+PL2,ORG17,P048,wild type,wild type,5-FU,100.0,1,
+PL2,ORG17,P048,wild type,wild type,5-FU,100.0,2,
+PL2,ORG17,P048,wild type,wild type,5-FU,100.0,3,
+PL2,ORG18,P051,wild type,wild type,5-FU,0.1,1,
+PL2,ORG18,P051,wild type,wild type,5-FU,0.1,2,
+PL2,ORG18,P051,wild type,wild type,5-FU,0.1,3,
+PL2,ORG18,P051,wild type,wild type,5-FU,0.3,1,
+PL2,ORG18,P051,wild type,wild type,5-FU,0.3,2,
+PL2,ORG18,P051,wild type,wild type,5-FU,0.3,3,
+PL2,ORG18,P051,wild type,wild type,5-FU,1.0,1,
+PL2,ORG18,P051,wild type,wild type,5-FU,1.0,2,
+PL2,ORG18,P051,wild type,wild type,5-FU,1.0,3,
+PL2,ORG18,P051,wild type,wild type,5-FU,3.0,1,
+PL2,ORG18,P051,wild type,wild type,5-FU,3.0,2,
+PL2,ORG18,P051,wild type,wild type,5-FU,3.0,3,
+PL2,ORG18,P051,wild type,wild type,5-FU,10.0,1,
+PL2,ORG18,P051,wild type,wild type,5-FU,10.0,2,
+PL2,ORG18,P051,wild type,wild type,5-FU,10.0,3,
+PL2,ORG18,P051,wild type,wild type,5-FU,30.0,1,
+PL2,ORG18,P051,wild type,wild type,5-FU,30.0,2,
+PL2,ORG18,P051,wild type,wild type,5-FU,30.0,3,
+PL2,ORG18,P051,wild type,wild type,5-FU,100.0,1,
+PL2,ORG18,P051,wild type,wild type,5-FU,100.0,2,
+PL2,ORG18,P051,wild type,wild type,5-FU,100.0,3,
+PL2,ORG19,P054,wild type,wild type,5-FU,0.1,1,
+PL2,ORG19,P054,wild type,wild type,5-FU,0.1,2,
+PL2,ORG19,P054,wild type,wild type,5-FU,0.1,3,
+PL2,ORG19,P054,wild type,wild type,5-FU,0.3,1,
+PL2,ORG19,P054,wild type,wild type,5-FU,0.3,2,
+PL2,ORG19,P054,wild type,wild type,5-FU,0.3,3,
+PL2,ORG19,P054,wild type,wild type,5-FU,1.0,1,
+PL2,ORG19,P054,wild type,wild type,5-FU,1.0,2,
+PL2,ORG19,P054,wild type,wild type,5-FU,1.0,3,
+PL2,ORG19,P054,wild type,wild type,5-FU,3.0,1,
+PL2,ORG19,P054,wild type,wild type,5-FU,3.0,2,
+PL2,ORG19,P054,wild type,wild type,5-FU,3.0,3,
+PL2,ORG19,P054,wild type,wild type,5-FU,10.0,1,
+PL2,ORG19,P054,wild type,wild type,5-FU,10.0,2,
+PL2,ORG19,P054,wild type,wild type,5-FU,10.0,3,
+PL2,ORG19,P054,wild type,wild type,5-FU,30.0,1,
+PL2,ORG19,P054,wild type,wild type,5-FU,30.0,2,
+PL2,ORG19,P054,wild type,wild type,5-FU,30.0,3,
+PL2,ORG19,P054,wild type,wild type,5-FU,100.0,1,
+PL2,ORG19,P054,wild type,wild type,5-FU,100.0,2,
+PL2,ORG19,P054,wild type,wild type,5-FU,100.0,3,
+PL2,ORG20,P057,mutant,wild type,5-FU,0.1,1,
+PL2,ORG20,P057,mutant,wild type,5-FU,0.1,2,
+PL2,ORG20,P057,mutant,wild type,5-FU,0.1,3,
+PL2,ORG20,P057,mutant,wild type,5-FU,0.3,1,
+PL2,ORG20,P057,mutant,wild type,5-FU,0.3,2,
+PL2,ORG20,P057,mutant,wild type,5-FU,0.3,3,
+PL2,ORG20,P057,mutant,wild type,5-FU,1.0,1,
+PL2,ORG20,P057,mutant,wild type,5-FU,1.0,2,
+PL2,ORG20,P057,mutant,wild type,5-FU,1.0,3,
+PL2,ORG20,P057,mutant,wild type,5-FU,3.0,1,
+PL2,ORG20,P057,mutant,wild type,5-FU,3.0,2,
+PL2,ORG20,P057,mutant,wild type,5-FU,3.0,3,
+PL2,ORG20,P057,mutant,wild type,5-FU,10.0,1,
+PL2,ORG20,P057,mutant,wild type,5-FU,10.0,2,
+PL2,ORG20,P057,mutant,wild type,5-FU,10.0,3,
+PL2,ORG20,P057,mutant,wild type,5-FU,30.0,1,
+PL2,ORG20,P057,mutant,wild type,5-FU,30.0,2,
+PL2,ORG20,P057,mutant,wild type,5-FU,30.0,3,
+PL2,ORG20,P057,mutant,wild type,5-FU,100.0,1,
+PL2,ORG20,P057,mutant,wild type,5-FU,100.0,2,
+PL2,ORG20,P057,mutant,wild type,5-FU,100.0,3,
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,0.1,1,110.6
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,0.1,2,102.7
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,0.1,3,95.4
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,0.3,1,107.6
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,0.3,2,94.1
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,0.3,3,97.6
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,1.0,1,97.2
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,1.0,2,97.1
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,1.0,3,93.5
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,3.0,1,90.4
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,3.0,2,82.6
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,3.0,3,81.3
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,10.0,1,74.5
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,10.0,2,71.0
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,10.0,3,73.5
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,30.0,1,58.2
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,30.0,2,46.3
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,30.0,3,60.6
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,100.0,1,27.1
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,100.0,2,28.8
+PL3,ORG01,P005,mutant,wild type,oxaliplatin,100.0,3,28.7
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,0.1,1,107.9
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,0.1,2,92.8
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,0.1,3,108.7
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,0.3,1,99.8
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,0.3,2,90.4
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,0.3,3,91.1
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,1.0,1,82.4
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,1.0,2,87.5
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,1.0,3,83.9
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,3.0,1,61.1
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,3.0,2,53.4
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,3.0,3,68.9
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,10.0,1,19.9
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,10.0,2,27.4
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,10.0,3,21.4
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,30.0,1,21.7
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,30.0,2,17.1
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,30.0,3,10.6
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,100.0,1,8.3
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,100.0,2,-4.2
+PL3,ORG02,P006,wild type,mutant,oxaliplatin,100.0,3,7.7
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,0.1,1,95.9
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,0.1,2,97.7
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,0.1,3,101.5
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,0.3,1,93.2
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,0.3,1,93.2
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,0.3,2,89.6
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,0.3,3,93.6
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,1.0,1,78.3
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,1.0,2,69.3
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,1.0,3,83.0
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,3.0,1,55.5
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,3.0,2,49.5
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,3.0,3,48.6
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,10.0,1,28.2
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,10.0,2,22.9
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,10.0,3,32.7
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,30.0,1,9.3
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,30.0,2,14.6
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,30.0,3,15.5
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,100.0,1,9.0
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,100.0,2,15.7
+PL3,ORG03,P009,wild type,wild type,oxaliplatin,100.0,3,3.8
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,0.1,1,92.0
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,0.1,2,99.8
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,0.1,3,91.7
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,0.3,1,98.0
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,0.3,2,94.0
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,0.3,3,95.8
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,1.0,1,74.2
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,1.0,2,75.5
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,1.0,3,79.3
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,3.0,1,66.3
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,3.0,2,57.7
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,3.0,3,47.4
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,10.0,1,24.2
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,10.0,2,21.6
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,10.0,3,25.7
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,30.0,1,19.8
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,30.0,2,22.0
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,30.0,3,12.4
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,100.0,1,8.5
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,100.0,2,16.1
+PL3,ORG04,P012,wild type,mutant,oxaliplatin,100.0,3,9.3
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,0.1,1,100.4
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,0.1,2,103.4
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,0.1,3,99.7
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,0.3,1,96.5
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,0.3,2,99.8
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,0.3,3,105.8
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,1.0,1,106.1
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,1.0,2,99.4
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,1.0,3,95.9
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,3.0,1,85.9
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,3.0,2,82.2
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,3.0,3,90.5
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,10.0,1,55.1
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,10.0,2,55.6
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,10.0,3,63.7
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,30.0,1,51.5
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,30.0,2,29.8
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,30.0,3,38.7
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,100.0,1,26.6
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,100.0,2,39.6
+PL3,ORG05,P015,mutant,wild type,oxaliplatin,100.0,3,29.7
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,0.1,1,98.3
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,0.1,2,102.4
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,0.1,3,93.3
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,0.3,1,94.4
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,0.3,2,85.7
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,0.3,3,88.7
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,1.0,1,76.0
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,1.0,2,88.4
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,1.0,3,86.0
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,3.0,1,46.9
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,3.0,2,58.0
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,3.0,3,48.1
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,10.0,1,17.3
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,10.0,2,21.9
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,10.0,3,28.3
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,30.0,1,0.5
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,30.0,2,4.4
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,30.0,3,11.7
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,100.0,1,6.8
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,100.0,2,9.1
+PL3,ORG06,P016,wild type,wild type,oxaliplatin,100.0,3,0.5
+PL3,org07,P024,mutant,wild type,oxaliplatin,0.1,1,94.6
+PL3,org07,P024,mutant,wild type,oxaliplatin,0.1,2,95.0
+PL3,org07,P024,mutant,wild type,oxaliplatin,0.1,3,94.6
+PL3,org07,P024,mutant,wild type,oxaliplatin,0.3,1,96.3
+PL3,org07,P024,mutant,wild type,oxaliplatin,0.3,2,95.3
+PL3,org07,P024,mutant,wild type,oxaliplatin,0.3,3,99.2
+PL3,org07,P024,mutant,wild type,oxaliplatin,1.0,1,92.6
+PL3,org07,P024,mutant,wild type,oxaliplatin,1.0,2,96.1
+PL3,org07,P024,mutant,wild type,oxaliplatin,1.0,3,96.6
+PL3,org07,P024,mutant,wild type,oxaliplatin,3.0,1,89.5
+PL3,org07,P024,mutant,wild type,oxaliplatin,3.0,2,99.1
+PL3,org07,P024,mutant,wild type,oxaliplatin,3.0,3,89.6
+PL3,org07,P024,mutant,wild type,oxaliplatin,10.0,1,68.4
+PL3,org07,P024,mutant,wild type,oxaliplatin,10.0,2,70.2
+PL3,org07,P024,mutant,wild type,oxaliplatin,10.0,3,67.1
+PL3,org07,P024,mutant,wild type,oxaliplatin,30.0,1,52.2
+PL3,org07,P024,mutant,wild type,oxaliplatin,30.0,2,44.7
+PL3,org07,P024,mutant,wild type,oxaliplatin,30.0,3,44.5
+PL3,org07,P024,mutant,wild type,oxaliplatin,100.0,1,36.2
+PL3,org07,P024,mutant,wild type,oxaliplatin,100.0,2,38.9
+PL3,org07,P024,mutant,wild type,oxaliplatin,100.0,3,31.8
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,0.1,1,103.5
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,0.1,2,96.2
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,0.1,3,97.1
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,0.3,1,96.7
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,0.3,2,96.1
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,0.3,3,104.2
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,1.0,1,100.0
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,1.0,2,99.5
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,1.0,3,92.3
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,3.0,1,91.6
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,3.0,2,96.9
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,3.0,3,104.9
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,10.0,1,78.5
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,10.0,2,76.7
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,10.0,3,82.9
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,30.0,1,60.9
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,30.0,2,62.3
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,30.0,3,64.9
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,100.0,1,45.7
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,100.0,2,39.8
+PL3,ORG08,P025,mutant,mutant,oxaliplatin,100.0,3,52.2
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,0.1,1,95.8
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,0.1,2,89.9
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,0.1,3,98.7
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,0.3,1,96.9
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,0.3,2,96.7
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,0.3,3,104.7
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,1.0,1,103.7
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,1.0,2,94.2
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,1.0,3,106.7
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,3.0,1,98.9
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,3.0,2,96.2
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,3.0,3,92.8
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,10.0,1,76.5
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,10.0,2,72.7
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,10.0,3,74.6
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,30.0,1,58.7
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,30.0,2,63.9
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,30.0,3,57.0
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,100.0,1,43.2
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,100.0,2,32.8
+PL3,ORG09,P031,mutant,mutant,oxaliplatin,100.0,3,42.5
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,0.1,1,105.3
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,0.1,2,100.1
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,0.1,3,98.4
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,0.3,1,93.6
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,0.3,2,100.9
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,0.3,3,97.3
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,1.0,1,87.6
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,1.0,2,89.2
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,1.0,3,81.2
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,3.0,1,66.8
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,3.0,2,74.3
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,3.0,3,65.3
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,10.0,1,40.2
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,10.0,2,35.2
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,10.0,3,41.2
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,30.0,1,19.9
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,30.0,2,27.4
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,30.0,3,17.3
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,100.0,1,14.2
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,100.0,2,17.1
+PL3,ORG10,P035,wild type,wild type,oxaliplatin,100.0,3,16.0
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,0.1,1,102.6
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,0.1,2,102.3
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,0.1,3,100.7
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,0.3,1,99.1
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,0.3,2,98.3
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,0.3,3,96.5
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,1.0,1,94.2
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,1.0,2,92.8
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,1.0,3,98.9
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,3.0,1,89.8
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,3.0,2,90.9
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,3.0,3,95.5
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,10.0,1,78.6
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,10.0,2,79.2
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,10.0,3,78.7
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,30.0,1,57.3
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,30.0,2,59.6
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,30.0,3,52.2
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,100.0,1,40.6
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,100.0,2,41.5
+PL4,ORG11,P038,mutant,mutant,oxaliplatin,100.0,3,38.3
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,0.1,1,100.1
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,0.1,2,90.1
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,0.1,3,94.9
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,0.3,1,99.0
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,0.3,2,97.8
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,0.3,3,98.9
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,1.0,1,91.7
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,1.0,2,78.5
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,1.0,3,87.3
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,3.0,1,73.3
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,3.0,2,65.5
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,3.0,3,66.6
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,10.0,1,42.5
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,10.0,2,40.0
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,10.0,3,35.4
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,30.0,1,22.8
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,30.0,2,32.9
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,30.0,3,20.4
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,100.0,1,15.4
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,100.0,2,10.4
+PL4,ORG12,P039,wild type,wild type,oxaliplatin,100.0,3,13.5
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,0.1,1,97.1
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,0.1,2,98.8
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,0.1,3,103.8
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,0.3,1,101.1
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,0.3,2,98.6
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,0.3,3,95.9
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,1.0,1,96.2
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,1.0,2,95.8
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,1.0,3,97.8
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,3.0,1,87.4
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,3.0,2,85.1
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,3.0,3,86.6
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,10.0,1,70.6
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,10.0,2,71.7
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,10.0,3,82.2
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,30.0,1,57.9
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,30.0,2,59.7
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,30.0,3,52.1
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,100.0,1,47.7
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,100.0,2,45.2
+PL4,ORG13,P041,wild type,mutant,oxaliplatin,100.0,3,42.3
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,0.1,1,99.8
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,0.1,2,98.8
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,0.1,3,85.7
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,0.3,1,91.1
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,0.3,2,95.9
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,0.3,3,85.4
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,1.0,1,73.6
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,1.0,2,82.4
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,1.0,3,76.7
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,3.0,1,49.2
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,3.0,2,45.3
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,3.0,3,57.6
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,10.0,1,18.1
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,10.0,2,31.1
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,10.0,3,21.9
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,30.0,1,10.3
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,30.0,2,13.8
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,30.0,3,13.5
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,100.0,1,10.7
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,100.0,2,12.9
+PL4,ORG14,P042,wild type,wild type,oxaliplatin,100.0,3,4.2
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,0.1,1,100.6
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,0.1,2,96.3
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,0.1,3,111.5
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,0.3,1,99.7
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,0.3,2,97.5
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,0.3,3,94.0
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,1.0,1,78.1
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,1.0,2,87.2
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,1.0,3,77.2
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,3.0,1,55.2
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,3.0,2,65.8
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,3.0,3,62.1
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,10.0,1,26.2
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,10.0,2,35.6
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,10.0,3,27.0
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,10.0,3,27.0
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,30.0,1,14.3
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,30.0,2,19.4
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,30.0,3,18.9
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,100.0,1,9.8
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,100.0,2,13.6
+PL4,ORG15,P045,wild type,mutant,oxaliplatin,100.0,3,9.1
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,0.1,1,110.2
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,0.1,2,99.9
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,0.1,3,98.3
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,0.3,1,105.0
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,0.3,2,104.9
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,0.3,3,96.5
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,1.0,1,102.6
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,1.0,2,99.8
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,1.0,3,98.0
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,3.0,1,98.0
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,3.0,2,92.3
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,3.0,3,82.1
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,10.0,1,76.2
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,10.0,2,83.0
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,10.0,3,75.2
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,30.0,1,54.0
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,30.0,2,47.5
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,30.0,3,60.4
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,100.0,1,36.2
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,100.0,2,38.4
+PL4,ORG16,P046,mutant,wild type,oxaliplatin,100.0,3,38.1
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,0.1,1,98.7
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,0.1,2,92.3
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,0.1,3,95.0
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,0.3,1,92.2
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,0.3,2,97.2
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,0.3,3,98.4
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,1.0,1,83.5
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,1.0,2,86.8
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,1.0,3,83.7
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,3.0,1,61.8
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,3.0,2,61.1
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,3.0,3,58.2
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,10.0,1,31.4
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,10.0,2,28.6
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,10.0,3,31.0
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,30.0,1,15.8
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,30.0,2,-11.6
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,30.0,3,16.9
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,100.0,1,7.0
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,100.0,2,7.8
+PL4,ORG17,P048,wild type,wild type,oxaliplatin,100.0,3,1.1
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,0.1,1,99.8
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,0.1,2,93.6
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,0.1,3,104.0
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,0.3,1,87.3
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,0.3,2,94.2
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,0.3,3,90.5
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,1.0,1,67.7
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,1.0,2,76.1
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,1.0,3,85.6
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,3.0,1,57.9
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,3.0,2,44.6
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,3.0,3,62.6
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,10.0,1,17.4
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,10.0,2,27.0
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,10.0,3,29.5
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,30.0,1,14.2
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,30.0,2,14.5
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,30.0,3,11.7
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,100.0,1,12.2
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,100.0,2,3.0
+PL4,ORG18,P051,wild type,wild type,oxaliplatin,100.0,3,5.0
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,0.1,1,100.3
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,0.1,2,97.0
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,0.1,3,93.5
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,0.3,1,88.2
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,0.3,2,91.6
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,0.3,3,83.2
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,1.0,1,49.3
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,1.0,2,64.7
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,1.0,3,58.7
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,3.0,1,41.0
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,3.0,2,33.6
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,3.0,3,30.6
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,10.0,1,20.8
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,10.0,2,13.6
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,10.0,3,18.2
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,30.0,1,3.8
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,30.0,2,6.3
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,30.0,3,6.7
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,100.0,1,5.6
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,100.0,2,2.8
+PL4,ORG19,P054,wild type,wild type,oxaliplatin,100.0,3,8.8
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,0.1,1,103.0
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,0.1,2,102.3
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,0.1,3,102.5
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,0.3,1,97.6
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,0.3,2,101.3
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,0.3,3,96.9
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,1.0,1,100.6
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,1.0,2,104.7
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,1.0,3,92.6
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,3.0,1,97.7
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,3.0,2,89.3
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,3.0,3,81.4
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,10.0,1,71.9
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,10.0,2,72.6
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,10.0,3,76.8
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,30.0,1,59.4
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,30.0,2,40.5
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,30.0,3,47.2
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,100.0,1,34.3
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,100.0,2,38.5
+PL4,ORG20,P057,mutant,wild type,oxaliplatin,100.0,3,37.3
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,30.0,1,101.0
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,30.0,2,105.8
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,30.0,3,98.8
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,100.0,1,95.1
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,100.0,2,101.1
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,100.0,3,101.2
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,300.0,1,97.6
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,300.0,2,95.9
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,300.0,3,95.2
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,1000.0,1,86.4
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,1000.0,2,101.4
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,1000.0,3,101.8
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,3000.0,1,103.9
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,3000.0,2,98.2
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,3000.0,3,103.4
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,10000.0,1,98.9
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,10000.0,2,101.0
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,10000.0,3,98.4
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,30000.0,1,94.7
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,30000.0,2,96.2
+PL5,ORG01,P005,mutant,wild type,Nutlin-3a,30000.0,3,89.6
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,30.0,1,95.3
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,30.0,2,104.5
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,30.0,3,96.4
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,100.0,1,94.3
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,100.0,2,88.3
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,100.0,3,97.5
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,300.0,1,83.7
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,300.0,2,79.0
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,300.0,3,83.1
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,1000.0,1,63.7
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,1000.0,2,47.8
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,1000.0,3,47.9
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,3000.0,1,23.1
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,3000.0,2,28.4
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,3000.0,3,16.6
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,10000.0,1,3.3
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,10000.0,2,8.1
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,10000.0,3,16.3
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,30000.0,1,5.8
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,30000.0,2,12.2
+PL5,ORG02,P006,wild type,mutant,Nutlin-3a,30000.0,3,5.4
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,30.0,1,93.8
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,30.0,2,96.5
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,30.0,3,107.9
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,100.0,1,98.9
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,100.0,2,105.8
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,100.0,3,93.8
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,300.0,1,92.6
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,300.0,2,88.6
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,300.0,3,84.1
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,1000.0,1,81.1
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,1000.0,2,68.5
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,1000.0,3,71.4
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,3000.0,1,42.3
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,3000.0,2,36.8
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,3000.0,3,38.2
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,10000.0,1,14.0
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,10000.0,2,21.8
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,10000.0,3,23.9
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,30000.0,1,15.2
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,30000.0,2,8.4
+PL5,ORG03,P009,wild type,wild type,Nutlin-3a,30000.0,3,11.7
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,30.0,1,91.5
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,30.0,2,106.6
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,30.0,3,105.3
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,100.0,1,97.6
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,100.0,2,90.8
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,100.0,3,92.6
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,300.0,1,95.7
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,300.0,2,86.1
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,300.0,3,103.0
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,1000.0,1,68.3
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,1000.0,2,73.4
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,1000.0,3,78.4
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,3000.0,1,37.2
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,3000.0,2,36.8
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,3000.0,3,52.0
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,10000.0,1,27.4
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,10000.0,2,28.5
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,10000.0,3,23.1
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,30000.0,1,14.6
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,30000.0,2,20.1
+PL5,ORG04,P012,wild type,mutant,Nutlin-3a,30000.0,3,19.9
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,30.0,1,109.3
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,30.0,2,88.5
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,30.0,3,103.1
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,100.0,1,98.8
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,100.0,2,91.6
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,100.0,3,95.1
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,300.0,1,101.4
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,300.0,2,107.2
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,300.0,3,103.0
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,1000.0,1,97.0
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,1000.0,2,95.0
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,1000.0,3,99.6
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,3000.0,1,107.2
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,3000.0,2,98.2
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,3000.0,3,100.1
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,10000.0,1,91.9
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,10000.0,2,87.5
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,10000.0,3,100.8
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,30000.0,1,98.0
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,30000.0,2,88.2
+PL5,ORG05,P015,mutant,wild type,Nutlin-3a,30000.0,3,98.7
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,30.0,1,92.1
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,30.0,2,101.9
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,30.0,3,98.5
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,100.0,1,97.5
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,100.0,2,97.0
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,100.0,3,103.7
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,300.0,1,97.1
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,300.0,2,92.7
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,300.0,3,96.9
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,1000.0,1,80.3
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,1000.0,2,76.3
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,1000.0,3,73.4
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,3000.0,1,58.2
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,3000.0,2,56.3
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,3000.0,3,60.6
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,10000.0,1,27.1
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,10000.0,2,31.3
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,10000.0,3,20.0
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,30000.0,1,14.4
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,30000.0,2,11.8
+PL5,ORG06,P016,wild type,wild type,Nutlin-3a,30000.0,3,19.3
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,30.0,1,90.7
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,30.0,2,98.5
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,30.0,3,105.7
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,100.0,1,93.3
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,100.0,2,100.7
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,100.0,3,103.7
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,300.0,1,105.9
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,300.0,2,109.4
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,300.0,3,96.8
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,1000.0,1,103.0
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,1000.0,2,94.8
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,1000.0,3,101.1
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,3000.0,1,100.3
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,3000.0,2,112.2
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,3000.0,3,95.5
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,10000.0,1,95.3
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,10000.0,2,97.9
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,10000.0,3,95.5
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,30000.0,1,97.5
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,30000.0,2,98.6
+PL5,ORG07,P024,mutant,wild type,Nutlin-3a,30000.0,3,90.3
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,30.0,1,98.6
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,30.0,2,96.7
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,30.0,3,96.5
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,100.0,1,101.7
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,100.0,2,98.7
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,100.0,3,100.9
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,300.0,1,101.3
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,300.0,2,96.2
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,300.0,3,98.3
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,1000.0,1,108.3
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,1000.0,2,93.1
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,1000.0,3,100.8
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,3000.0,1,87.7
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,3000.0,2,85.2
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,3000.0,3,88.4
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,10000.0,1,100.1
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,10000.0,2,98.6
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,10000.0,3,99.0
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,30000.0,1,97.4
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,30000.0,2,91.2
+PL5,ORG08,P025,mutant,mutant,Nutlin-3a,30000.0,3,87.5
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,30.0,1,97.1
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,30.0,2,96.6
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,30.0,3,103.1
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,100.0,1,107.4
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,100.0,2,101.2
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,100.0,3,96.0
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,300.0,1,92.6
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,300.0,2,102.5
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,300.0,3,103.1
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,1000.0,1,108.2
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,1000.0,2,100.9
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,1000.0,3,90.7
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,3000.0,1,103.3
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,3000.0,2,96.1
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,3000.0,3,97.4
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,10000.0,1,93.4
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,10000.0,2,102.0
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,10000.0,3,106.8
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,30000.0,1,97.7
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,30000.0,2,98.0
+PL5,ORG09,P031,mutant,mutant,Nutlin-3a,30000.0,3,100.0
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,30.0,1,100.5
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,30.0,2,97.2
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,30.0,3,94.8
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,100.0,1,91.8
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,100.0,2,93.7
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,100.0,3,97.2
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,300.0,1,89.5
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,300.0,2,94.9
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,300.0,3,92.1
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,1000.0,1,74.7
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,1000.0,2,76.5
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,1000.0,3,71.9
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,3000.0,1,45.9
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,3000.0,2,39.8
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,3000.0,3,45.8
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,10000.0,1,24.3
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,10000.0,2,26.0
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,10000.0,3,32.0
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,30000.0,1,19.3
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,30000.0,2,22.5
+PL5,ORG10,P035,wild type,wild type,Nutlin-3a,30000.0,3,20.9
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,0.03,1,102.3
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,0.03,2,100.9
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,0.03,3,97.7
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,0.1,1,99.5
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,0.1,2,97.1
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,0.1,3,101.2
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,0.3,1,93.2
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,0.3,2,97.4
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,0.3,3,91.7
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,1.0,1,100.4
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,1.0,2,98.9
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,1.0,3,96.9
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,3.0,1,104.0
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,3.0,2,106.3
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,3.0,3,98.8
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,10.0,1,96.9
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,10.0,2,98.8
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,10.0,3,89.6
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,30.0,1,86.7
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,30.0,2,101.3
+PL6,ORG11,P038,mutant,mutant,Nutlin-3a,30.0,3,84.5
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,0.03,1,100.9
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,0.03,2,96.4
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,0.03,3,106.8
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,0.1,1,102.7
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,0.1,2,95.5
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,0.1,3,971.0
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,0.3,1,75.2
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,0.3,2,80.8
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,0.3,3,84.6
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,1.0,1,54.3
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,1.0,2,43.4
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,1.0,3,40.2
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,3.0,1,18.8
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,3.0,2,22.3
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,3.0,3,18.4
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,10.0,1,1.3
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,10.0,2,6.1
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,10.0,3,12.0
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,30.0,1,9.4
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,30.0,2,3.2
+PL6,ORG12,P039,wild type,wild type,Nutlin-3a,30.0,3,5.6
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,0.03,1,106.2
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,0.03,2,104.7
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,0.03,3,102.1
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,0.1,1,102.5
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,0.1,2,85.7
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,0.1,3,109.8
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,0.3,1,94.8
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,0.3,2,104.2
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,0.3,3,100.1
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,1.0,1,99.9
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,1.0,2,94.5
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,1.0,3,97.4
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,3.0,1,95.5
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,3.0,2,94.7
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,3.0,3,97.4
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,10.0,1,99.2
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,10.0,2,99.1
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,10.0,3,95.1
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,30.0,1,102.8
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,30.0,2,95.7
+PL6,ORG13,P041,wild type,mutant,Nutlin-3a,30.0,3,95.9
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,0.03,1,98.7
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,0.03,2,93.1
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,0.03,3,95.9
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,0.1,1,102.1
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,0.1,2,100.7
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,0.1,3,84.3
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,0.3,1,95.0
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,0.3,2,97.5
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,0.3,3,105.6
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,1.0,1,75.1
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,1.0,2,74.7
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,1.0,3,78.9
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,3.0,1,45.3
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,3.0,2,47.9
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,3.0,3,46.6
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,10.0,1,21.0
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,10.0,2,21.1
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,10.0,3,22.9
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,30.0,1,14.6
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,30.0,2,17.0
+PL6,ORG14,P042,wild type,wild type,Nutlin-3a,30.0,3,8.5
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,0.03,1,94.3
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,0.03,2,104.0
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,0.03,3,98.9
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,0.1,1,96.5
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,0.1,2,91.7
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,0.1,3,102.9
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,0.3,1,90.5
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,0.3,2,97.8
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,0.3,3,93.3
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,1.0,1,80.7
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,1.0,2,69.1
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,1.0,3,68.0
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,3.0,1,38.1
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,3.0,2,43.0
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,3.0,3,37.0
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,10.0,1,11.9
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,10.0,2,13.5
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,10.0,3,21.4
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,30.0,1,2.2
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,30.0,2,9.2
+PL6,ORG15,P045,wild type,mutant,Nutlin-3a,30.0,3,1.1
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,0.03,1,112.9
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,0.03,2,110.7
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,0.03,3,97.5
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,0.1,1,100.0
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,0.1,2,98.7
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,0.1,3,102.8
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,0.3,1,107.0
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,0.3,2,103.6
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,0.3,3,103.8
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,1.0,1,91.4
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,1.0,2,95.4
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,1.0,3,94.5
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,3.0,1,94.8
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,3.0,2,107.1
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,3.0,3,100.3
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,10.0,1,100.0
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,10.0,2,96.3
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,10.0,3,96.5
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,30.0,1,104.5
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,30.0,2,93.8
+PL6,ORG16,P046,mutant,wild type,Nutlin-3a,30.0,3,97.7
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,0.03,1,101.1
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,0.03,2,103.1
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,0.03,3,92.0
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,0.1,1,91.3
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,0.1,2,98.8
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,0.1,3,96.4
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,0.3,1,91.9
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,0.3,2,87.1
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,0.3,3,89.7
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,1.0,1,62.7
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,1.0,2,55.3
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,1.0,3,67.8
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,3.0,1,40.5
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,3.0,2,37.6
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,3.0,3,36.0
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,10.0,1,18.8
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,10.0,2,16.5
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,10.0,3,17.4
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,30.0,1,10.9
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,30.0,2,18.0
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,30.0,3,11.4
+PL6,ORG17,P048,wild type,wild type,Nutlin-3a,30.0,3,11.4
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,0.03,1,90.7
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,0.03,2,98.7
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,0.03,3,102.8
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,0.1,1,102.9
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,0.1,2,91.0
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,0.1,3,104.0
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,0.3,1,91.4
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,0.3,2,89.3
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,0.3,3,87.5
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,1.0,1,66.2
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,1.0,2,69.6
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,1.0,3,69.8
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,3.0,1,41.5
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,3.0,2,38.9
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,3.0,3,41.6
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,10.0,1,30.9
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,10.0,2,6.5
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,10.0,3,18.4
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,30.0,1,4.2
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,30.0,2,9.7
+PL6,ORG18,P051,wild type,wild type,Nutlin-3a,30.0,3,10.0
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,0.03,1,92.9
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,0.03,2,103.2
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,0.03,3,103.7
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,0.1,1,100.3
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,0.1,2,102.8
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,0.1,3,102.4
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,0.3,1,92.3
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,0.3,2,88.7
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,0.3,3,92.6
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,1.0,1,59.1
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,1.0,2,62.1
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,1.0,3,69.2
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,3.0,1,33.0
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,3.0,2,36.7
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,3.0,3,44.9
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,10.0,1,14.7
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,10.0,2,22.6
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,10.0,3,22.2
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,30.0,1,0.5
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,30.0,2,11.1
+PL6,ORG19,P054,wild type,wild type,Nutlin-3a,30.0,3,5.0
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,0.03,1,98.2
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,0.03,2,105.5
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,0.03,3,103.5
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,0.1,1,92.5
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,0.1,2,101.6
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,0.1,3,101.2
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,0.3,1,97.0
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,0.3,2,100.9
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,0.3,3,108.0
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,1.0,1,96.9
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,1.0,2,90.2
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,1.0,3,103.0
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,3.0,1,101.1
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,3.0,2,101.9
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,3.0,3,98.9
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,10.0,1,91.9
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,10.0,2,92.2
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,10.0,3,93.2
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,30.0,1,93.3
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,30.0,2,95.1
+PL6,ORG20,P057,mutant,wild type,Nutlin-3a,30.0,3,88.1
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.0003,1,101.5
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.0003,2,96.7
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.0003,3,94.3
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.001,1,94.2
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.001,2,92.3
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.001,3,95.6
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.003,1,83.1
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.003,2,85.5
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.003,3,94.4
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.01,1,66.5
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.01,2,72.1
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.01,3,73.9
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.03,1,62.5
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.03,2,59.8
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.03,3,60.2
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.1,1,57.0
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.1,2,51.3
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.1,3,45.4
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.3,1,52.7
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.3,2,54.0
+PL7,ORG01,P005,mutant,wild type,cetuximab,0.3,3,49.6
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.0003,1,97.0
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.0003,2,91.7
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.0003,3,104.5
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.001,1,92.3
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.001,2,108.8
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.001,3,102.0
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.003,1,99.3
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.003,2,97.9
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.003,3,92.7
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.01,1,94.3
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.01,2,92.3
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.01,3,100.6
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.03,1,101.9
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.03,2,94.8
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.03,3,105.5
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.1,1,111.9
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.1,2,102.6
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.1,3,89.4
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.3,1,95.3
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.3,2,99.6
+PL7,ORG02,P006,wild type,mutant,cetuximab,0.3,3,102.1
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.0003,1,95.7
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.0003,2,93.7
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.0003,3,94.7
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.001,1,101.3
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.001,2,102.1
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.001,3,93.5
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.003,1,90.1
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.003,2,105.1
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.003,3,90.9
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.01,1,77.6
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.01,2,62.3
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.01,3,69.3
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.03,1,61.4
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.03,2,67.7
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.03,3,68.6
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.1,1,59.7
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.1,2,55.6
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.1,3,52.5
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.3,1,60.3
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.3,2,50.2
+PL7,ORG03,P009,wild type,wild type,cetuximab,0.3,3,46.1
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.0003,1,97.0
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.0003,2,97.7
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.0003,3,100.0
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.001,1,100.1
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.001,2,100.7
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.001,3,94.0
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.003,1,100.4
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.003,2,101.1
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.003,3,103.7
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.01,1,104.6
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.01,2,101.1
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.01,3,101.7
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.03,1,95.4
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.03,2,104.6
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.03,3,103.0
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.1,1,83.5
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.1,2,90.6
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.1,3,93.1
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.3,1,104.4
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.3,2,94.7
+PL7,ORG04,P012,wild type,mutant,cetuximab,0.3,3,98.5
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.0003,1,87.8
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.0003,2,99.0
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.0003,3,98.4
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.001,1,90.7
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.001,2,100.9
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.001,3,96.9
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.003,1,72.8
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.003,2,78.5
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.003,3,89.5
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.01,1,68.1
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.01,2,58.3
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.01,3,64.2
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.03,1,42.4
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.03,2,43.6
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.03,3,47.0
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.1,1,33.3
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.1,2,29.6
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.1,3,40.4
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.3,1,28.5
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.3,2,30.7
+PL7,ORG05,P015,mutant,wild type,cetuximab,0.3,3,37.4
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.0003,1,92.7
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.0003,2,105.3
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.0003,3,91.9
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.001,1,99.9
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.001,2,86.0
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.001,3,92.9
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.003,1,91.9
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.003,2,83.1
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.003,3,83.5
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.01,1,64.2
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.01,2,76.0
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.01,3,72.6
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.03,1,53.4
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.03,2,59.5
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.03,3,41.6
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.1,1,30.6
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.1,2,39.3
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.1,3,40.6
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.3,1,40.5
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.3,2,31.7
+PL7,ORG06,P016,wild type,wild type,cetuximab,0.3,3,32.7
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.0003,1,91.1
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.0003,2,101.1
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.0003,3,100.2
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.001,1,88.7
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.001,2,101.8
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.001,3,84.3
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.003,1,91.3
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.003,2,80.3
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.003,3,74.8
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.01,1,67.3
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.01,2,72.9
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.01,3,74.8
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.03,1,57.3
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.03,2,54.8
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.03,3,48.7
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.1,1,47.1
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.1,2,49.7
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.1,3,40.4
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.3,1,46.0
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.3,2,50.5
+PL7,ORG07,P024,mutant,wild type,cetuximab,0.3,3,41.2
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.0003,1,99.1
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.0003,2,98.8
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.0003,3,97.5
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.001,1,100.9
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.001,2,92.8
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.001,3,97.8
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.003,1,101.3
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.003,2,95.7
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.003,3,97.6
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.01,1,107.0
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.01,2,92.8
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.01,3,100.2
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.03,1,102.0
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.03,2,96.7
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.03,3,94.5
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.1,1,101.1
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.1,2,91.6
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.1,3,98.1
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.3,1,91.2
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.3,2,96.8
+PL7,ORG08,P025,mutant,mutant,cetuximab,0.3,3,104.4
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.0003,1,91.6
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.0003,2,99.1
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.0003,3,101.8
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.001,1,97.5
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.001,2,98.8
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.001,3,100.7
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.003,1,102.8
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.003,2,106.2
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.003,3,97.7
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.01,1,93.8
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.01,2,101.7
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.01,3,103.0
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.03,1,93.6
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.03,2,95.3
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.03,3,102.4
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.1,1,106.0
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.1,2,98.5
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.1,3,100.0
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.3,1,102.2
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.3,2,97.7
+PL7,ORG09,P031,mutant,mutant,cetuximab,0.3,3,93.3
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.0003,1,91.0
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.0003,2,102.3
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.0003,3,89.7
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.001,1,89.9
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.001,2,99.2
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.001,3,82.8
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.003,1,76.4
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.003,2,77.8
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.003,3,74.0
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.01,1,51.9
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.01,2,55.7
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.01,3,52.7
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.03,1,39.2
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.03,2,54.0
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.03,3,42.4
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.1,1,41.4
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.1,2,46.3
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.1,3,37.1
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.3,1,37.7
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.3,2,41.8
+PL7,ORG10,P035,wild type,wild type,cetuximab,0.3,3,42.3
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.0003,1,101.6
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.0003,2,99.3
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.0003,3,97.1
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.001,1,97.9
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.001,2,98.0
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.001,3,98.6
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.003,1,100.8
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.003,2,98.9
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.003,3,94.4
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.01,1,95.5
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.01,2,100.0
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.01,3,104.5
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.03,1,104.8
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.03,2,100.3
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.03,3,103.8
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.1,1,95.2
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.1,2,98.2
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.1,3,92.8
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.3,1,103.7
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.3,2,100.7
+PL8,ORG11,P038,mutant,mutant,cetuximab,0.3,3,107.2
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.0003,1,95.6
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.0003,2,100.4
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.0003,3,100.8
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.001,1,87.2
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.001,2,98.7
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.001,3,99.2
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.003,1,85.1
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.003,2,83.9
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.003,3,80.5
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.01,1,59.3
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.01,2,68.8
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.01,3,58.9
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.03,1,51.4
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.03,2,56.1
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.03,3,53.4
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.1,1,44.4
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.1,2,49.6
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.1,3,41.3
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.3,1,37.6
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.3,2,36.6
+PL8,ORG12 ,P039,wild type,wild type,cetuximab,0.3,3,44.2
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.0003,1,110.8
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.0003,2,104.1
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.0003,3,94.0
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.001,1,102.0
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.001,2,90.5
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.001,3,100.2
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.003,1,94.8
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.003,2,98.4
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.003,3,97.8
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.01,1,94.4
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.01,2,92.5
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.01,3,93.9
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.03,1,99.2
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.03,2,103.5
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.03,3,108.8
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.1,1,93.8
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.1,2,103.4
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.1,3,94.6
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.3,1,97.9
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.3,2,99.2
+PL8,ORG13,P041,wild type,mutant,cetuximab,0.3,3,105.7
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.0003,1,99.5
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.0003,2,96.9
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.0003,3,90.9
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.001,1,94.8
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.001,2,93.7
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.001,3,98.6
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.003,1,90.3
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.003,2,82.3
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.003,3,87.8
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.01,1,80.6
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.01,2,83.3
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.01,3,72.7
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.03,1,53.9
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.03,2,56.7
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.03,3,56.7
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.1,1,53.7
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.1,2,53.8
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.1,3,58.8
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.3,1,54.0
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.3,2,43.5
+PL8,ORG14,P042,wild type,wild type,cetuximab,0.3,3,44.6
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.0003,1,97.8
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.0003,2,97.2
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.0003,3,105.2
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.001,1,107.1
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.001,2,93.3
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.001,3,101.9
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.003,1,93.6
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.003,2,96.3
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.003,3,93.3
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.01,1,97.2
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.01,2,92.5
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.01,3,101.0
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.03,1,110.7
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.03,2,92.8
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.03,3,110.7
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.1,1,91.9
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.1,2,104.1
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.1,3,95.3
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.3,1,97.0
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.3,2,93.6
+PL8,ORG15,P045,wild type,mutant,cetuximab,0.3,3,93.3
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.0003,1,94.7
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.0003,2,96.1
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.0003,3,93.7
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.001,1,88.6
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.001,2,87.3
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.001,3,94.3
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.003,1,86.4
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.003,2,86.1
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.003,3,86.5
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.01,1,67.7
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.01,2,67.8
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.01,3,67.5
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.03,1,52.0
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.03,2,56.6
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.03,3,46.2
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.1,1,39.1
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.1,2,38.8
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.1,3,45.9
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.3,1,43.6
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.3,2,41.9
+PL8,ORG16,P046,mutant,wild type,cetuximab,0.3,3,50.3
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.0003,1,102.5
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.0003,2,92.9
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.0003,3,93.0
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.001,1,84.0
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.001,2,93.8
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.001,3,96.2
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.003,1,92.0
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.003,2,74.3
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.003,3,87.9
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.01,1,66.4
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.01,2,70.2
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.01,3,67.9
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.03,1,58.1
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.03,2,63.3
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.03,3,60.3
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.1,1,50.2
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.1,2,37.3
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.1,3,47.2
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.3,1,42.0
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.3,2,37.9
+PL8,ORG17,P048,wild type,wild type,cetuximab,0.3,3,43.8
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.0003,1,89.4
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.0003,2,96.4
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.0003,3,98.9
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.001,1,91.4
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.001,2,93.9
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.001,3,98.9
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.003,1,79.7
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.003,2,88.4
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.003,3,82.8
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.01,1,70.4
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.01,2,79.5
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.01,3,76.3
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.03,1,60.2
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.03,2,54.1
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.03,3,55.7
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.1,1,45.0
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.1,2,51.6
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.1,3,48.6
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.3,1,32.0
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.3,2,42.5
+PL8,ORG18,P051,wild type,wild type,cetuximab,0.3,3,41.5
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.0003,1,97.2
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.0003,2,102.1
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.0003,3,97.8
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.001,1,95.0
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.001,2,98.1
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.001,3,94.0
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.003,1,86.8
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.003,2,88.2
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.003,3,92.2
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.01,1,85.5
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.01,2,66.1
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.01,3,61.1
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.03,1,57.6
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.03,2,52.9
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.03,3,60.0
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.1,1,44.4
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.1,2,42.7
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.1,3,57.7
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.3,1,48.5
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.3,2,43.0
+PL8,ORG19,P054,wild type,wild type,cetuximab,0.3,3,49.7
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.0003,1,96.3
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.0003,2,97.2
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.0003,3,102.4
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.001,1,95.2
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.001,2,90.8
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.001,3,89.6
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.003,1,82.5
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.003,2,88.2
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.003,3,84.7
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.01,1,51.5
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.01,2,55.2
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.01,3,57.0
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.03,1,33.2
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.03,2,57.5
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.03,3,34.9
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.1,1,44.0
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.1,2,28.4
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.1,3,39.8
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.3,1,38.2
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.3,2,30.8
+PL8,ORG20,P057,mutant,wild type,cetuximab,0.3,3,29.4
