@@ -232,6 +232,9 @@
     code span.vs { color: #4070a0; } /* VerbatimString */
     code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
   </style>
+  <style>
+  @media screen { div.sourceCode, pre { padding-bottom: 1em; } }
+  </style>
 </head>
 <body>
 <h1
@@ -255,8 +258,11 @@ Kursmaterialien</li>
 benötigten Pakete</li>
 </ul>
 <p>Die Installation muss nur <strong>einmal vor Beginn des
-Praktikums</strong> durchgeführt werden.</p>
-<p>Bitte befolge alle Schritte in der angegebenen Reihenfolge.</p>
+Praktikums</strong> durchgeführt werden. Plane dafür etwa eine Stunde
+ein.</p>
+<p>Bitte befolge alle Schritte in der angegebenen Reihenfolge. Du
+brauchst keine Vorkenntnisse: Jeder Befehl ist angegeben, und bei jedem
+Schritt steht, was du sehen solltest.</p>
 <hr />
 <h1 id="überblick">Überblick</h1>
 <p>Nach erfolgreicher Installation sieht dein Arbeitsablauf so aus:</p>
@@ -282,7 +288,8 @@ Datenanalyse</code></pre>
 <p>Du benötigst:</p>
 <p>☑ Einen Computer mit Windows, macOS oder Linux<br />
 ☑ Internetverbindung (für die Installation; die Kursnotebooks selbst
-funktionieren offline)</p>
+funktionieren offline)<br />
+☑ Etwa 2 GB freien Speicherplatz</p>
 <p>Folgende Software wird installiert:</p>
 <p>☑ Visual Studio Code<br />
 ☑ Git<br />
@@ -291,35 +298,168 @@ funktionieren offline)</p>
 <p>Die Python-Version und alle Python-Pakete werden automatisch von
 <code>uv</code> verwaltet.</p>
 <hr />
+<h1 id="bevor-du-anfängst-arbeiten-mit-dem-terminal">Bevor du anfängst:
+Arbeiten mit dem Terminal</h1>
+<p>Einige Schritte verwenden das <strong>Terminal</strong>: ein Fenster,
+in das du Befehle eintippst, statt zu klicken. Wenn du es noch nie
+benutzt hast, lies zuerst diesen Abschnitt. Das dauert fünf Minuten.</p>
+<h2 id="ein-terminal-öffnen">Ein Terminal öffnen</h2>
+<h3 id="windows">Windows</h3>
+<p>Klicke auf den Start-Button, tippe <code>PowerShell</code> und drücke
+Enter.</p>
+<h3 id="macos">macOS</h3>
+<p>Drücke <code>Cmd + Leertaste</code>, tippe <code>Terminal</code> und
+drücke Enter. (Oder: Finder → Programme → Dienstprogramme →
+Terminal.)</p>
+<h3 id="linux">Linux</h3>
+<p>Drücke <code>Strg + Alt + T</code> oder öffne “Terminal” im
+Anwendungsmenü.</p>
+<h2 id="einen-befehl-ausführen">Einen Befehl ausführen</h2>
+<ol type="1">
+<li>Kopiere den Befehl aus einem grauen Kasten dieser Anleitung (nur den
+Befehl, sonst nichts).</li>
+<li>Füge ihn in das Terminal ein:
+<ul>
+<li>Windows: <code>Strg + V</code> oder Rechtsklick</li>
+<li>macOS: <code>Cmd + V</code></li>
+<li>Linux: <code>Strg + Umschalt + V</code></li>
+</ul></li>
+<li>Drücke <strong>Enter</strong>.</li>
+<li>Warte, bis der Befehl fertig ist. Das erkennst du daran, dass die
+Zeile mit dem blinkenden Cursor wieder erscheint (zum Beispiel
+<code>PS C:\Users\anna&gt;</code> unter Windows oder
+<code>anna@MacBook ~ %</code> unter macOS).</li>
+</ol>
+<p>Graue Kästen, vor denen “Du solltest … sehen” steht, zeigen die
+erwartete <strong>Ausgabe</strong>. Tippe sie nicht ein.</p>
+<h2 id="wo-bin-ich-der-benutzerordner">Wo bin ich? Der
+Benutzerordner</h2>
+<p>Ein Terminal arbeitet immer in einem Ordner, dem <strong>aktuellen
+Ordner</strong>. Ein neues Terminal startet immer in deinem
+<strong>Benutzerordner</strong> (Home-Ordner):</p>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>Benutzerordner (Beispiel für den Benutzernamen
+<code>anna</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td><code>C:\Users\anna</code></td>
+</tr>
+<tr>
+<td>macOS</td>
+<td><code>/Users/anna</code></td>
+</tr>
+<tr>
+<td>Linux</td>
+<td><code>/home/anna</code></td>
+</tr>
+</tbody>
+</table>
+<p>Dieser Befehl zeigt den aktuellen Ordner an (er funktioniert auf
+allen drei Systemen):</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="bu">pwd</span></span></code></pre></div>
+<p>Drei weitere Befehle sind alles, was du brauchst:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Befehl</th>
+<th>Was er tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>cd data_science_human_biology_course_material</code></td>
+<td>in den Ordner mit diesem Namen wechseln</td>
+</tr>
+<tr>
+<td><code>cd ..</code></td>
+<td>einen Ordner nach oben wechseln</td>
+</tr>
+<tr>
+<td><code>cd ~</code></td>
+<td>zurück in deinen Benutzerordner, egal wo du gerade bist</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tipp:</strong> Tippe die ersten Buchstaben eines Ordnernamens
+und drücke die <code>Tab</code>-Taste. Das Terminal ergänzt den Namen
+und vermeidet Tippfehler.</p>
+<h2 id="wo-der-kursordner-liegen-wird">Wo der Kursordner liegen
+wird</h2>
+<p>In dieser Anleitung wird der Kursordner <strong>direkt in deinem
+Benutzerordner</strong> angelegt. So musst du nirgendwohin navigieren
+und vermeidest zwei häufige Probleme:</p>
+<ul>
+<li><strong>Leerzeichen und Sonderzeichen</strong> in Ordnernamen (zum
+Beispiel <code>Meine Dokumente</code> oder <code>Übungen</code>) lassen
+Befehle scheitern, wenn der Name nicht in Anführungszeichen steht. Der
+Kursordner hat keine Leerzeichen.</li>
+<li><strong>Synchronisierte Ordner</strong> (OneDrive, iCloud Drive,
+Dropbox) können die Installation blockieren oder stark verlangsamen. Auf
+vielen Computern werden die Ordner <code>Dokumente</code> und
+<code>Schreibtisch</code> synchronisiert. Dein Benutzerordner selbst
+nicht.</li>
+</ul>
+<p>Falls du trotzdem einen anderen Ort wählst, setze den Ordnernamen in
+Anführungszeichen, wenn er ein Leerzeichen enthält, zum Beispiel
+<code>cd "Meine Kurse"</code>.</p>
+<hr />
 <h1 id="schritt-1---visual-studio-code-installieren">Schritt 1 - Visual
 Studio Code installieren</h1>
 <p>Lade Visual Studio Code herunter:</p>
 <p><a href="https://code.visualstudio.com/">Visual Studio Code</a></p>
 <p>Installiere VS Code mit den Standardeinstellungen.</p>
+<ul>
+<li><strong>Windows:</strong> Lass die Option “Add to PATH” (Zu PATH
+hinzufügen) eingeschaltet (sie ist standardmäßig an).</li>
+<li><strong>macOS:</strong> Ziehe “Visual Studio Code” nach dem Download
+in den Ordner “Programme”. Starte es nicht aus dem Ordner
+“Downloads”.</li>
+</ul>
 <p>Öffne VS Code nach der Installation einmal, um sicherzustellen, dass
 es korrekt funktioniert.</p>
 <hr />
 <h1 id="schritt-2---git-installieren">Schritt 2 - Git installieren</h1>
 <p>Git wird benötigt, um die Kursmaterialien herunterzuladen und später
 zu aktualisieren.</p>
+<h3 id="windows-1">Windows</h3>
 <p>Lade Git herunter:</p>
 <p><a href="https://git-scm.com/downloads">Git</a></p>
-<p>Installiere Git mit den Standardeinstellungen.</p>
-<p>Unter Linux kannst du Git auch mit deinem Paketmanager installieren,
-zum Beispiel unter Ubuntu oder Debian:</p>
-<div class="sourceCode" id="cb2"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt install git <span class="at">-y</span></span></code></pre></div>
+<p>Starte das Installationsprogramm und klicke auf jeder Seite auf
+“Next”, ohne etwas zu ändern, und am Ende auf “Install”.</p>
+<h3 id="macos-1">macOS</h3>
+<p>Öffne ein Terminal und gib ein:</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span></code></pre></div>
+<p>Wenn Git noch nicht installiert ist, öffnet macOS ein Fenster und
+bietet an, die “Befehlszeilenentwickler-Tools” (command line developer
+tools) zu installieren. Klicke auf <strong>Installieren</strong>,
+akzeptiere die Lizenz und warte, bis die Installation fertig ist (das
+kann 10 Minuten oder länger dauern). Gib dann erneut
+<code>git --version</code> ein.</p>
+<h3 id="linux-1">Linux</h3>
+<p>Installiere Git mit deinem Paketmanager, zum Beispiel unter Ubuntu
+oder Debian:</p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt install git <span class="at">-y</span></span></code></pre></div>
+<p>(Das Terminal fragt nach deinem Passwort. Während du es tippst,
+erscheint nichts auf dem Bildschirm. Das ist normal; tippe es ein und
+drücke Enter.)</p>
 <hr />
 <h2 id="git-installation-testen">Git-Installation testen</h2>
-<p>Öffne ein Terminal.</p>
-<h3 id="windows">Windows</h3>
-<p>Öffne:</p>
-<pre><code>Startmenü → PowerShell</code></pre>
-<h3 id="macos">macOS</h3>
-<p>Öffne:</p>
-<pre><code>Programme → Dienstprogramme → Terminal</code></pre>
-<h3 id="linux">Linux</h3>
-<p>Öffne dein Terminal.</p>
+<p>Schließe alle Terminals und öffne ein <strong>neues</strong> Terminal
+(siehe “Ein Terminal öffnen” oben). Ein Terminal kennt nur Programme,
+die installiert wurden, bevor es geöffnet wurde.</p>
 <p>Gib ein:</p>
 <div class="sourceCode" id="cb5"><pre
 class="sourceCode bash"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span></code></pre></div>
@@ -338,8 +478,9 @@ installiert.</p>
 <li>stellt sicher, dass alle Teilnehmenden dieselbe Umgebung
 verwenden</li>
 </ul>
+<p>Du musst Python <strong>nicht</strong> selbst installieren.</p>
 <hr />
-<h2 id="windows-1">Windows</h2>
+<h2 id="windows-2">Windows</h2>
 <p>Öffne PowerShell und führe aus:</p>
 <div class="sourceCode" id="cb7"><pre
 class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>powershell <span class="op">-</span>ExecutionPolicy ByPass <span class="op">-</span>c <span class="st">&quot;irm https://astral.sh/uv/install.ps1 | iex&quot;</span></span></code></pre></div>
@@ -349,7 +490,7 @@ class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb7-
 class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>id<span class="op">=</span>astral-sh<span class="op">.</span><span class="fu">uv</span> <span class="op">-</span>e</span></code></pre></div>
 <hr />
 <h2 id="macos-und-linux">macOS und Linux</h2>
-<p>Öffne ein Terminal:</p>
+<p>Öffne ein Terminal und führe aus:</p>
 <div class="sourceCode" id="cb9"><pre
 class="sourceCode bash"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="ex">curl</span> <span class="at">-LsSf</span> https://astral.sh/uv/install.sh <span class="kw">|</span> <span class="fu">sh</span></span></code></pre></div>
 <p>Falls <code>curl</code> unter Linux (Ubuntu oder Debian) fehlt:</p>
@@ -360,8 +501,13 @@ class="sourceCode bash"><code class="sourceCode bash"><span id="cb10-1"><a href=
 <p>Teste die Installation:</p>
 <div class="sourceCode" id="cb11"><pre
 class="sourceCode bash"><code class="sourceCode bash"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> <span class="at">--version</span></span></code></pre></div>
-<p>Beispiel:</p>
+<p>Du solltest eine Ausgabe ähnlich wie diese sehen:</p>
 <pre><code>uv 0.x.x</code></pre>
+<p>Wenn stattdessen “command not found” (macOS, Linux) oder “wird nicht
+erkannt” bzw. “is not recognized” (Windows) erscheint, schließe
+<strong>alle</strong> Terminals und öffne ein neues. Wenn es dann immer
+noch nicht funktioniert, starte den Computer neu und versuche es noch
+einmal.</p>
 <hr />
 <h1 id="schritt-4---vs-code-erweiterungen-installieren">Schritt 4 -
 VS-Code-Erweiterungen installieren</h1>
@@ -371,7 +517,9 @@ VS-Code-Erweiterungen installieren</h1>
 <img src="assets/extensions.svg" alt="Extensions" />
 <figcaption aria-hidden="true">Extensions</figcaption>
 </figure>
-<p>Installiere die folgenden Erweiterungen:</p>
+<p>Tippe die Erweiterungs-ID oben in das Suchfeld, klicke auf die
+Erweiterung mit dem richtigen Herausgeber und klicke auf “Installieren”
+(Install). Installiere die folgenden Erweiterungen:</p>
 <table>
 <colgroup>
 <col style="width: 25%" />
@@ -419,22 +567,26 @@ Python-Code</td>
 <hr />
 <h1 id="schritt-5---kursmaterialien-herunterladen">Schritt 5 -
 Kursmaterialien herunterladen</h1>
-<p>Öffne ein Terminal.</p>
-<p>Navigiere zu dem Ort, an dem du die Kursmaterialien speichern
-möchtest.</p>
-<p>Beispiel:</p>
+<p>Öffne ein <strong>neues</strong> Terminal. Es startet in deinem
+Benutzerordner (siehe “Wo bin ich? Der Benutzerordner” oben). Du kannst
+das prüfen mit:</p>
 <div class="sourceCode" id="cb13"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> Documents</span></code></pre></div>
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="bu">pwd</span></span></code></pre></div>
+<p>Du solltest deinen Benutzerordner sehen, zum Beispiel
+<code>C:\Users\anna</code>, <code>/Users/anna</code> oder
+<code>/home/anna</code>.</p>
 <p>Lade das Repository herunter:</p>
 <div class="sourceCode" id="cb14"><pre
 class="sourceCode bash"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/MarcoMernberger/data_science_human_biology_course_material.git</span></code></pre></div>
+<p>Dadurch entsteht in deinem Benutzerordner der Kursordner
+<code>data_science_human_biology_course_material</code>.</p>
 <p>Wechsle in das Kursverzeichnis:</p>
 <div class="sourceCode" id="cb15"><pre
 class="sourceCode bash"><code class="sourceCode bash"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> data_science_human_biology_course_material</span></code></pre></div>
 <p>Überprüfe den Inhalt:</p>
 <p>Linux oder macOS:</p>
 <div class="sourceCode" id="cb16"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ls</span> <span class="at">-al</span></span></code></pre></div>
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ls</span></span></code></pre></div>
 <p>Windows:</p>
 <div class="sourceCode" id="cb17"><pre
 class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="fu">dir</span></span></code></pre></div>
@@ -446,65 +598,183 @@ notebooks
 data
 assets
 outputs</code></pre>
+<p><strong>Wo ist der Kursordner auf meinem Computer?</strong> In deinem
+Benutzerordner:</p>
+<ul>
+<li><strong>Windows:</strong> Klicke im Datei-Explorer in die
+Adresszeile, tippe <code>%USERPROFILE%</code> und drücke Enter.</li>
+<li><strong>macOS:</strong> Drücke im Finder
+<code>Cmd + Umschalt + H</code>.</li>
+<li><strong>Linux:</strong> Öffne den Dateimanager; er startet in deinem
+Benutzerordner.</li>
+</ul>
 <hr />
 <h1 id="schritt-6---python-umgebung-erstellen">Schritt 6 -
 Python-Umgebung erstellen</h1>
-<p>Führe im Kursverzeichnis aus:</p>
+<p>Bleib im selben Terminal. Du musst dich <strong>im
+Kursverzeichnis</strong> befinden (der letzte Teil der Zeile mit dem
+Cursor ist <code>data_science_human_biology_course_material</code>).
+Falls du inzwischen ein neues Terminal geöffnet hast, führe zuerst
+aus:</p>
 <div class="sourceCode" id="cb19"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> sync</span></code></pre></div>
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> ~</span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> data_science_human_biology_course_material</span></code></pre></div>
+<p>Führe dann aus:</p>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> sync</span></code></pre></div>
 <p>Dieser Befehl:</p>
 <ul>
+<li>lädt die passende Python-Version herunter</li>
 <li>erstellt eine eigene Python-Umgebung</li>
 <li>installiert alle benötigten Python-Pakete</li>
 <li>installiert genau die Versionen, die im Kurs verwendet werden</li>
 </ul>
-<p>Die erste Installation kann einige Minuten dauern.</p>
+<p>Die erste Installation kann einige Minuten dauern. Sie ist fertig,
+wenn die Zeile mit dem Cursor wieder erscheint. Die letzten Zeilen sehen
+ähnlich aus wie:</p>
+<pre><code>Installed 127 packages in 25s</code></pre>
+<p>(Die Anzahl der Pakete und die Zeit können abweichen.)</p>
+<p>Wenn die Warnung “Failed to hardlink files; falling back to full
+copy” erscheint, kannst du sie ignorieren. Die Installation hat trotzdem
+funktioniert.</p>
 <p>Nach erfolgreicher Installation gibt es einen neuen Ordner:</p>
 <pre><code>.venv</code></pre>
-<p>Dieser Ordner enthält deine Kursumgebung.</p>
-<p>Bitte lösche oder verändere diesen Ordner nicht.</p>
+<p>Dieser Ordner enthält deine Kursumgebung. Bitte lösche oder verändere
+diesen Ordner nicht.</p>
+<p><strong>Eventuell siehst du <code>.venv</code> in deinem Dateimanager
+nicht</strong>, weil Ordner, deren Name mit einem Punkt beginnt,
+versteckt sind:</p>
+<ul>
+<li><strong>macOS Finder:</strong> Drücke
+<code>Cmd + Umschalt + .</code> (Befehlstaste, Umschalttaste und Punkt),
+um versteckte Ordner anzuzeigen. Erneutes Drücken blendet sie wieder
+aus.</li>
+<li><strong>Linux-Dateimanager:</strong> Drücke
+<code>Strg + H</code>.</li>
+<li><strong>Windows Datei-Explorer:</strong> <code>.venv</code> ist
+normalerweise sichtbar. Falls nicht: Ansicht → Einblenden →
+Ausgeblendete Elemente.</li>
+</ul>
+<p>Du kannst es auch im Terminal prüfen:</p>
+<p>Linux oder macOS:</p>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ls</span> <span class="at">-a</span></span></code></pre></div>
+<p>Windows:</p>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="fu">dir</span> <span class="op">-</span>Force</span></code></pre></div>
+<p>Die Liste muss <code>.venv</code> enthalten. Du musst diesen Ordner
+nicht öffnen; VS Code findet ihn selbst.</p>
 <hr />
 <h1 id="schritt-7---den-kurs-in-vs-code-öffnen">Schritt 7 - Den Kurs in
 VS Code öffnen</h1>
-<p>Im Terminal:</p>
-<div class="sourceCode" id="cb21"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> .</span></code></pre></div>
-<p>Alternativ:</p>
+<p>Öffne den <strong>Kursordner</strong> in VS Code (nicht eine einzelne
+Datei und nicht deinen Benutzerordner):</p>
 <ol type="1">
-<li>Öffne VS Code</li>
+<li>Öffne VS Code.</li>
 <li>Wähle:</li>
 </ol>
-<pre><code>Datei → Ordner öffnen</code></pre>
-<p>(englisch: <code>File → Open Folder</code>)</p>
+<pre><code>Datei → Ordner öffnen...</code></pre>
+<p>(englisch: <code>File → Open Folder...</code>; macOS:
+<code>Datei → Ordner öffnen...</code> oder
+<code>Datei → Öffnen...</code>)</p>
 <ol start="3" type="1">
-<li>Wähle:</li>
+<li>Gehe im Fenster, das sich öffnet, zu deinem Benutzerordner:
+<ul>
+<li><strong>Windows:</strong> Klicke oben in die Adresszeile, tippe
+<code>%USERPROFILE%</code> und drücke Enter.</li>
+<li><strong>macOS:</strong> Drücke <code>Cmd + Umschalt + H</code>.</li>
+<li><strong>Linux:</strong> Klicke links auf “Persönlicher Ordner”
+(Home).</li>
+</ul></li>
+<li>Klicke <strong>einmal</strong> auf den Ordner</li>
 </ol>
 <pre><code>data_science_human_biology_course_material</code></pre>
+<p>und dann auf “Ordner auswählen” (Windows) bzw. “Öffnen” (macOS,
+Linux).</p>
+<ol start="5" type="1">
+<li><p>VS Code fragt: “Vertrauen Sie den Autoren der Dateien in diesem
+Ordner?” (Do you trust the authors …). Klicke auf <strong>“Ja, ich
+vertraue den Autoren”</strong> (Yes, I trust the authors). Sonst öffnet
+VS Code den Ordner im “Eingeschränkten Modus” (Restricted Mode), und
+Notebooks können nicht ausgeführt werden.</p></li>
+<li><p>Wenn VS Code eine Meldung zeigt wie “We noticed a new environment
+has been created. Do you want to select it for the workspace folder?”,
+klicke auf <strong>Yes</strong> (Ja).</p></li>
+</ol>
+<p><strong>Kontrolle:</strong> Der Explorer links in VS Code zeigt oben
+den Namen des Kursordners und direkt darunter die Ordner
+<code>assets</code>, <code>data</code>, <code>notebooks</code> und
+<code>outputs</code>. Wenn du nur eine einzelne Datei oder einen anderen
+Ordner siehst, wiederhole diesen Schritt.</p>
+<h3 id="alternative-vs-code-aus-dem-terminal-öffnen">Alternative: VS
+Code aus dem Terminal öffnen</h3>
+<p>Im Terminal, im Kursverzeichnis:</p>
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> .</span></code></pre></div>
+<p>(<code>code</code>, ein Leerzeichen und ein Punkt.)</p>
+<p>Wenn “command not found” erscheint (macOS):</p>
+<ol type="1">
+<li>Öffne VS Code.</li>
+<li>Drücke <code>Cmd + Umschalt + P</code>.</li>
+<li>Tippe <code>shell command</code> und wähle <strong>“Shell Command:
+Install ‘code’ command in PATH”</strong> (deutsch: “Shellbefehl:
+Befehl”code” in PATH installieren”).</li>
+<li>Schließe das Terminal, öffne ein neues, wechsle wieder in das
+Kursverzeichnis
+(<code>cd data_science_human_biology_course_material</code>) und führe
+erneut <code>code .</code> aus.</li>
+</ol>
+<p>Unter Windows und Linux funktioniert <code>code .</code> nach der
+Installation von VS Code. Falls nicht, schließe alle Terminals und öffne
+ein neues, oder verwende einfach <code>Datei → Ordner öffnen...</code>
+wie oben beschrieben.</p>
 <hr />
 <h1 id="schritt-8---python-umgebung-in-vs-code-auswählen">Schritt 8 -
 Python-Umgebung in VS Code auswählen</h1>
-<p>VS Code muss wissen, welche Python-Version verwendet werden soll.</p>
+<p>VS Code muss wissen, welche Python-Umgebung verwendet werden soll:
+die im Ordner <code>.venv</code> des Kurses.</p>
 <p>Drücke:</p>
 <h2 id="windowslinux">Windows/Linux</h2>
 <pre><code>Strg + Umschalt + P</code></pre>
-<h2 id="macos-1">macOS</h2>
+<h2 id="macos-2">macOS</h2>
 <pre><code>Cmd + Umschalt + P</code></pre>
-<p>Suche nach:</p>
+<p>Oben im Fenster erscheint ein Suchfeld (die
+<strong>Befehlspalette</strong>). Tippe:</p>
 <pre><code>Python: Select Interpreter</code></pre>
-<p>Falls dein VS Code auf Deutsch eingestellt ist, heißt der Befehl
+<p>und wähle diesen Befehl aus. Falls dein VS Code auf Deutsch
+eingestellt ist, heißt der Befehl
 <code>Python: Interpreter auswählen</code>.</p>
-<p>Wähle den Eintrag, der zum <code>.venv</code>-Ordner des Kurses
-gehört, zum Beispiel:</p>
-<pre><code>Python 3.12.x (.venv)</code></pre>
-<p>oder</p>
-<pre><code>Python 3.13.x (.venv)</code></pre>
-<p>Die genaue Versionsnummer spielt keine Rolle, solange
-<code>.venv</code> Teil des Eintrags ist.</p>
+<p>Es erscheint eine Liste von Python-Umgebungen. Wähle den Eintrag,
+dessen <strong>Pfad <code>.venv</code> enthält</strong>. Er ist oft als
+“Recommended” (Empfohlen) markiert und sieht ähnlich aus wie:</p>
+<p>macOS oder Linux:</p>
+<pre><code>data-science-human-biology (3.13.x)   ./.venv/bin/python</code></pre>
+<p>Windows:</p>
+<pre><code>data-science-human-biology (3.13.x)   .\.venv\Scripts\python.exe</code></pre>
+<p>Name, Versionsnummer und Darstellung können sich je nach Computer und
+VS-Code-Version unterscheiden (zum Beispiel
+<code>Python 3.13.x ('.venv': venv)</code>). Entscheidend ist
+<strong><code>.venv</code></strong> im Eintrag. Wähle
+<strong>keine</strong> Einträge ohne <code>.venv</code>, zum Beispiel
+<code>/usr/bin/python3</code> oder ein Python aus dem Microsoft
+Store.</p>
+<p>Das Bild unten zeigt ein Beispiel; deine Liste kann anders
+aussehen.</p>
 <figure>
 <img src="assets/select_interpreter.svg"
 alt="Select Python Interpreter" />
 <figcaption aria-hidden="true">Select Python Interpreter</figcaption>
 </figure>
+<p><strong>Wenn kein Eintrag mit <code>.venv</code>
+erscheint:</strong></p>
+<ol type="1">
+<li>Prüfe, ob VS Code den Kursordner zeigt (siehe die Kontrolle am Ende
+von Schritt 7).</li>
+<li>Prüfe, ob Schritt 6 erfolgreich war (<code>.venv</code>
+existiert).</li>
+<li>Schließe VS Code vollständig und öffne es erneut. Wiederhole dann
+diesen Schritt.</li>
+</ol>
 <hr />
 <h1 id="schritt-9---jupyterlab-testen">Schritt 9 - JupyterLab
 testen</h1>
@@ -515,31 +785,51 @@ auch direkt mit JupyterLab absolvieren.</p>
 <p>JupyterLab läuft in deinem Webbrowser und benötigt weniger Ressourcen
 als eine vollständige Entwicklungsumgebung.</p>
 <h2 id="jupyterlab-starten">JupyterLab starten</h2>
-<p>Öffne ein Terminal im Kursverzeichnis:</p>
-<div class="sourceCode" id="cb29"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run jupyter lab</span></code></pre></div>
+<p>Du brauchst ein Terminal <strong>im Kursverzeichnis</strong>. Am
+einfachsten ist das in VS Code eingebaute Terminal: Wähle im
+VS-Code-Menü <code>Terminal → Neues Terminal</code> (englisch:
+<code>Terminal → New Terminal</code>). Es öffnet sich unten im Fenster
+und startet automatisch im Kursordner.</p>
+<p>(Alternativ: Öffne ein neues Terminal und führe zuerst
+<code>cd data_science_human_biology_course_material</code> aus.)</p>
+<p>Führe aus:</p>
+<div class="sourceCode" id="cb33"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run jupyter lab</span></code></pre></div>
 <p>Es öffnet sich automatisch ein Browserfenster mit JupyterLab.</p>
 <p>Falls sich kein Browser automatisch öffnet, kopiere die angezeigte
 URL in deinen Browser.</p>
 <p>Beispiel:</p>
 <p><a href="http://localhost:8888/lab">http://localhost:8888/lab</a></p>
+<p><strong>Lass das Terminal geöffnet, solange du in JupyterLab
+arbeitest.</strong> Wenn du das Terminal schließt, wird JupyterLab
+beendet.</p>
 <p>In JupyterLab ist der Kernel <code>Python 3 (ipykernel)</code> der
 richtige, weil JupyterLab mit <code>uv run</code> gestartet wurde.</p>
 <h2 id="jupyterlab-beenden">JupyterLab beenden</h2>
-<p>Drücke im Terminal:</p>
+<p>Speichere deine Notebooks. Drücke dann im Terminal (auch unter macOS
+mit <code>Strg</code>/<code>Ctrl</code>, nicht <code>Cmd</code>):</p>
 <p><code>Strg + C</code></p>
+<p>Wenn das Terminal fragt “Shutdown this Jupyter server (y/[n])?”,
+tippe <code>y</code> und drücke Enter.</p>
 <hr />
 <h1 id="schritt-10---installation-testen">Schritt 10 - Installation
 testen</h1>
-<p>Öffne:</p>
+<p>Öffne in VS Code links den Explorer und doppelklicke auf:</p>
 <pre><code>notebooks/00_setup_test.ipynb</code></pre>
-<p>Klicke in VS Code oben rechts im Notebook auf “Select Kernel” (Kernel
-auswählen) und wähle den Eintrag, der zu <code>.venv</code> gehört:</p>
-<pre><code>Python Environments... → Python 3.x.x (.venv)</code></pre>
+<p>Klicke oben rechts im Notebook auf “Select Kernel” (Kernel
+auswählen), dann auf:</p>
+<pre><code>Python Environments...</code></pre>
+<p>(deutsch: “Python-Umgebungen…”) und wähle denselben Eintrag wie in
+Schritt 8, den mit <strong><code>.venv</code></strong>, zum
+Beispiel:</p>
+<pre><code>data-science-human-biology (3.13.x)   .venv</code></pre>
 <figure>
 <img src="assets/select_kernel.svg" alt="Select Kernel" />
 <figcaption aria-hidden="true">Select Kernel</figcaption>
 </figure>
+<p>Wenn VS Code anbietet, <code>ipykernel</code> oder andere Pakete zu
+installieren, hast du die falsche Umgebung ausgewählt. Klicke auf
+“Abbrechen” (Cancel) und wähle den Eintrag mit <code>.venv</code>.</p>
 <p>Klicke dann auf:</p>
 <pre><code>Run All</code></pre>
 <p>(deutsch: “Alle ausführen”)</p>
@@ -557,6 +847,13 @@ sichtbar sein.</p>
 <p>Diese Dateien kannst du direkt in VS Code oder in JupyterLab
 öffnen.</p>
 <p>Code kannst du mit der ▶-Schaltfläche ausführen.</p>
+<h2 id="ein-terminal-im-kursordner-öffnen">Ein Terminal im Kursordner
+öffnen</h2>
+<p>Für alle Befehle während des Kurses (Ordner kopieren,
+<code>git pull</code>, <code>uv run jupyter lab</code>) verwendest du am
+besten das in VS Code eingebaute Terminal:
+<code>Terminal → Neues Terminal</code>. Es startet automatisch im
+Kursordner.</p>
 <h2 id="in-einer-eigenen-kopie-arbeiten">In einer eigenen Kopie
 arbeiten</h2>
 <p>Bitte arbeite <strong>nicht</strong> direkt im Ordner
@@ -566,13 +863,13 @@ aktualisieren” weiter unten).</p>
 <p>Kopiere stattdessen den Ordner des jeweiligen Tages in den Ordner
 <code>my_work</code> und arbeite dort. Zum Beispiel für Tag 1:</p>
 <p>Linux oder macOS:</p>
-<div class="sourceCode" id="cb34"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mkdir</span> <span class="at">-p</span> my_work</span>
-<span id="cb34-2"><a href="#cb34-2" aria-hidden="true" tabindex="-1"></a><span class="fu">cp</span> <span class="at">-r</span> notebooks/day01 my_work/</span></code></pre></div>
+<div class="sourceCode" id="cb39"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mkdir</span> <span class="at">-p</span> my_work</span>
+<span id="cb39-2"><a href="#cb39-2" aria-hidden="true" tabindex="-1"></a><span class="fu">cp</span> <span class="at">-r</span> notebooks/day01 my_work/</span></code></pre></div>
 <p>Windows (PowerShell):</p>
-<div class="sourceCode" id="cb35"><pre
-class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="fu">New-Item</span> <span class="op">-</span>ItemType Directory <span class="op">-</span>Force my_work</span>
-<span id="cb35-2"><a href="#cb35-2" aria-hidden="true" tabindex="-1"></a><span class="fu">Copy-Item</span> <span class="op">-</span>Recurse notebooks\day01 my_work\</span></code></pre></div>
+<div class="sourceCode" id="cb40"><pre
+class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a><span class="fu">New-Item</span> <span class="op">-</span>ItemType Directory <span class="op">-</span>Force my_work</span>
+<span id="cb40-2"><a href="#cb40-2" aria-hidden="true" tabindex="-1"></a><span class="fu">Copy-Item</span> <span class="op">-</span>Recurse notebooks\day01 my_work\</span></code></pre></div>
 <p>Du kannst den Ordner auch im VS-Code-Explorer kopieren und
 einfügen.</p>
 <p>Wichtig:</p>
@@ -590,9 +887,10 @@ du die Übungsaufgaben bearbeiten möchtest.</li>
 <h1 id="kursmaterialien-aktualisieren">Kursmaterialien
 aktualisieren</h1>
 <p>Wenn neue oder aktualisierte Materialien bereitgestellt werden:</p>
-<p>Öffne ein Terminal im Kursverzeichnis und führe aus:</p>
-<div class="sourceCode" id="cb36"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull</span></code></pre></div>
+<p>Öffne ein Terminal im Kursverzeichnis (in VS Code:
+<code>Terminal → Neues Terminal</code>) und führe aus:</p>
+<div class="sourceCode" id="cb41"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull</span></code></pre></div>
 <hr />
 <h1 id="python-pakete-aktualisieren">Python-Pakete aktualisieren</h1>
 <p>Die Kursumgebung wird zentral über <code>pyproject.toml</code> und
@@ -600,9 +898,9 @@ class="sourceCode bash"><code class="sourceCode bash"><span id="cb36-1"><a href=
 <p>Wenn dem Kurs neue Python-Pakete hinzugefügt werden, werden sie über
 das Kurs-Repository bereitgestellt.</p>
 <p>Nach dem Aktualisieren der Kursmaterialien:</p>
-<div class="sourceCode" id="cb37"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull</span>
-<span id="cb37-2"><a href="#cb37-2" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> sync</span></code></pre></div>
+<div class="sourceCode" id="cb42"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull</span>
+<span id="cb42-2"><a href="#cb42-2" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> sync</span></code></pre></div>
 <h1 id="eigene-python-pakete-hinzufügen">Eigene Python-Pakete
 hinzufügen</h1>
 <p>Bitte füge während des Kurses keine Pakete selbst hinzu. Alle
@@ -610,10 +908,10 @@ Teilnehmenden müssen genau dieselbe Umgebung haben.</p>
 <p>Wenn du später für eigene Projekte zusätzliche Pakete verwenden
 möchtest, lege einen separaten Projektordner außerhalb des Kursordners
 an und nutze dort <code>uv</code>:</p>
-<div class="sourceCode" id="cb38"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> init my_project</span>
-<span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> my_project</span>
-<span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> add <span class="op">&lt;</span>paket<span class="op">&gt;</span></span></code></pre></div>
+<div class="sourceCode" id="cb43"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> init my_project</span>
+<span id="cb43-2"><a href="#cb43-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> my_project</span>
+<span id="cb43-3"><a href="#cb43-3" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> add <span class="op">&lt;</span>paket<span class="op">&gt;</span></span></code></pre></div>
 <p><code>uv add</code> aktualisiert automatisch
 <code>pyproject.toml</code> und <code>uv.lock</code> dieses
 Projekts.</p>
@@ -626,8 +924,8 @@ uv.lock</code></pre>
 <h2 id="installiere-keine-pakete-auf-anderem-weg">Installiere keine
 Pakete auf anderem Weg</h2>
 <p>Bitte verwende nicht:</p>
-<div class="sourceCode" id="cb40"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pip</span> install <span class="op">&lt;</span>paket<span class="op">&gt;</span></span></code></pre></div>
+<div class="sourceCode" id="cb45"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pip</span> install <span class="op">&lt;</span>paket<span class="op">&gt;</span></span></code></pre></div>
 <p>Die Kursumgebung wird automatisch verwaltet über:</p>
 <pre><code>pyproject.toml</code></pre>
 <p>und</p>
@@ -642,6 +940,40 @@ nicht</h2>
 <p>enthält deine persönliche Python-Umgebung für diesen Kurs.</p>
 <hr />
 <h1 id="fehlerbehebung">Fehlerbehebung</h1>
+<h2 id="problem-command-not-found-oder-wird-nicht-erkannt">Problem:
+“command not found” oder “wird nicht erkannt”</h2>
+<p>Das Terminal kennt das Programm (<code>git</code>, <code>uv</code>
+oder <code>code</code>) nicht.</p>
+<ol type="1">
+<li>Schließe <strong>alle</strong> Terminals und öffne ein neues. Ein
+Terminal kennt nur Programme, die installiert wurden, bevor es geöffnet
+wurde.</li>
+<li>Wenn das nicht hilft, starte den Computer neu.</li>
+<li>Für <code>code</code> unter macOS: siehe “Alternative: VS Code aus
+dem Terminal öffnen” in Schritt 7.</li>
+</ol>
+<hr />
+<h2
+id="problem-no-such-file-or-directory-oder-der-pfad-kann-nicht-gefunden-werden">Problem:
+“No such file or directory” oder “Der Pfad … kann nicht gefunden
+werden”</h2>
+<p>Du bist im falschen Ordner. Prüfe den aktuellen Ordner mit:</p>
+<div class="sourceCode" id="cb49"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="bu">pwd</span></span></code></pre></div>
+<p>Gehe zurück in deinen Benutzerordner und in den Kursordner:</p>
+<div class="sourceCode" id="cb50"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> ~</span>
+<span id="cb50-2"><a href="#cb50-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> data_science_human_biology_course_material</span></code></pre></div>
+<p>Wenn ein Ordnername Leerzeichen enthält, setze ihn in
+Anführungszeichen, zum Beispiel <code>cd "Meine Kurse"</code>.</p>
+<hr />
+<h2
+id="problem-git-clone-meldet-destination-path-already-exists">Problem:
+<code>git clone</code> meldet “destination path … already exists”</h2>
+<p>Der Kursordner wurde bereits heruntergeladen. Lade ihn nicht erneut
+herunter; mache mit
+<code>cd data_science_human_biology_course_material</code> weiter.</p>
+<hr />
 <h2 id="problem-vs-code-findet-python-nicht">Problem: VS Code findet
 Python nicht</h2>
 <p>Öffne die Befehlspalette:</p>
@@ -652,8 +984,10 @@ Python nicht</h2>
 <p>Wähle:</p>
 <pre><code>Python: Select Interpreter</code></pre>
 <p>(deutsch: <code>Python: Interpreter auswählen</code>)</p>
-<p>und wähle den Eintrag, der zu folgendem Ordner gehört:</p>
+<p>und wähle den Eintrag, der Folgendes enthält:</p>
 <pre><code>.venv</code></pre>
+<p>Wenn es keinen solchen Eintrag gibt, siehe “Wenn kein Eintrag mit
+<code>.venv</code> erscheint” in Schritt 8.</p>
 <hr />
 <h2
 id="problem-ein-notebook-findet-eine-datendatei-nicht-filenotfounderror">Problem:
@@ -672,15 +1006,15 @@ overwritten”</h2>
 Kopiere dein verändertes Notebook zuerst in deinen Ordner
 <code>my_work</code> (siehe “In einer eigenen Kopie arbeiten”). Führe
 dann aus:</p>
-<div class="sourceCode" id="cb48"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> restore notebooks</span>
-<span id="cb48-2"><a href="#cb48-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull</span></code></pre></div>
+<div class="sourceCode" id="cb55"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> restore notebooks</span>
+<span id="cb55-2"><a href="#cb55-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull</span></code></pre></div>
 <hr />
 <h2 id="problem-etwas-funktioniert-nicht">Problem: Etwas funktioniert
 nicht</h2>
 <p>Versuche zuerst:</p>
-<div class="sourceCode" id="cb49"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> sync</span></code></pre></div>
+<div class="sourceCode" id="cb56"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> sync</span></code></pre></div>
 <p>und starte VS Code neu.</p>
 <p>Wenn das Problem weiterhin besteht, notiere:</p>
 <ol type="1">
@@ -691,7 +1025,7 @@ class="sourceCode bash"><code class="sourceCode bash"><span id="cb49-1"><a href=
 <li>Linux</li>
 </ul></li>
 <li><p>Den Befehl, den du ausgeführt hast</p></li>
-<li><p>Die vollständige Fehlermeldung</p></li>
+<li><p>Die vollständige Fehlermeldung (ein Screenshot genügt)</p></li>
 </ol>
 <hr />
 <h1 id="checkliste-vor-beginn-des-praktikums">Checkliste vor Beginn des
